@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0</Main>
+  <toolStripDropDownButton_GameList>ゲーム切替 (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripButton_AddGame>ゲーム追加 (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>MODインポート (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>MODエクスポート (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_SetupMOD>MODインストール (&amp;S)</toolStripButton_SetupMOD>
+  <toolStripButton_UninsMOD>MODアンインストール (&amp;U)</toolStripButton_UninsMOD>
+  <toolStripButton_DeleteMOD>MOD削除 (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>画面更新 (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>表示モード (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>バージョン情報 (&amp;I)</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>MODライブラリをアイコンで表示</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>MODライブラリをリストで表示</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>インストール済みライブラリをアイコンで表示</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>インストール済みライブラリをリストで表示</toolStripMenuItem_ShowListDONE>
+  <toolStripLabel_MODPath>MODライブラリ：</toolStripLabel_MODPath>
+  <toolStripButton_OpenGameFolder>ゲームフォルダを開く (&amp;G)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>MODフォルダを開く (&amp;M)</toolStripButton_OpenMODSFolder>
+  <toolStripStatusLabel_info>処理中</toolStripStatusLabel_info>
+  <About>バージョン情報</About>
+  <label_Title>SmartMOD Manager v1.0.0 \nオフラインゲームMOD管理ツール</label_Title>
+  <richTextBox_Info>（1）、ソフトウェア紹介：\n    本ソフトウェアはオープンソースで無償のオフラインMODファイル管理ツールです，複数のゲームを同時に管理でき，ZIP形式のMODをゲームのMODライブラリへインポート、ZIP形式のMODファイルをエクスポートできます。ゲームMODのインストールとアンインストール,MODのインストール時に置き換えられるゲームファイルをバックアップし，アンインストール時に元のファイルを自動的に復元し，影響を受けるMODのアンインストールを自動的に連動処理します，開発言語はC#で，.NETFramework4.5を基に開発されています。\n    本ソフトウェアのEXEは実行時に外部ファイルに依存せず，必要なファイルはすべて実行時に展開されるため，軽量、ポータブルな実行が可能です。\n\n    本ソフトウェアは [GPL‑3.0（GNU General Public License v3.0）] オープンソースライセンスに従います，ソースコードは [ GitHub ] で入手できます。ライセンスが許す範囲内で本ソフトウェアを自由に使用、変更・配布できます。\n\n（2）、機能紹介：\n    [ゲーム追加] 異なるゲームを追加してそれぞれのゲームを管理しやすくできます。\n    [ゲーム切替] 管理するゲームを切り替えることができます。\n    [MODインポート] zip形式のMODリソースをゲームのMODライブラリへインポートし，zip形式のMODパッケージを本ソフトウェアへドラッグしても，MODライブラリへインポートできます。\n    [MODエクスポート] MODをzip形式の圧縮ファイルとしてエクスポートします。\n    [MODインストール] MODライブラリのMODをゲームへインストールし，インストールと同時にゲーム内で置き換えられるファイルをバックアップします。\n    [MODアンインストール] ゲームへインストールしたMODをアンインストールし，アンインストールと同時にゲームの元のファイルを復元し，そのMODが他のMODの前提インストールMODかどうかを確認して,後からインストールされたMODもまとめてアンインストールし，エラーが発生しないようにします。\n    [MOD削除] ゲームのMODライブラリで選択したMODを削除します。\n    [画面更新] リストの表示を更新します。\n\n（3）、ソフトウェア紹介：\n    初回コンパイル：2026年11月21日\n    作者：姚广满（Matt.Yao）\n  </richTextBox_Info>
+  <button_Close>閉じる(&amp;C)</button_Close>
+  <messageBox_ShutdownTitle>使用上の注意</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1、このソフトウェアでMODを管理する際は，関連するゲームのプロセスが終了しており，ゲームやMODリソースファイルが開かれていないか、バックグラウンドで占有されていないことを確認してください，ファイルの破損を防ぐためです。\n 2、ログオフしてからWindowsシステムに再ログインして操作する方が確実な場合があります。\n\n注意：選択で“はい”を選ぶと，Windowsシステムからログオフします。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>ゲーム追加</messageBox_AddGameTitle>
+  <messageBox_AddGame>ゲームリストが存在しないことを検出しました，まだMODマネージャーにゲームを1件も追加していません，今すぐ手動で追加しますか？\n\n注意：選択で“いいえ”を選ぶと，アプリケーションの所在フォルダがそのままゲームフォルダになります。</messageBox_AddGame>
+  <messageBox_NoAddGame>既にこのゲームを追加済みです，重複して追加する必要はありません！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>MODインストール</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>インストールするMODが選択されていません！</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MODファイルツリーが見つかりません，インストールに失敗しました！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>MODアンインストール</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>選択したMODは後からインストールされたMODの依存項目です，後からインストールされたMODの実行時にエラーが発生しないよう，まとめて削除する必要があります，後からインストールされたMODもまとめて削除しますか？\n\n注意：選択で“いいえ”を選ぶと，何も行いません。</messageBox_NoSelectLastDONE>
+  <messageBox_DeleteEmptyFolder>MODのアンインストールが完了しました，ゲームフォルダ内に残っている空フォルダを削除しますか？\n\n注意：選択で“いいえ”を選ぶと，何も行いません。</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNoneDONE>MODは1件もアンインストールされていません，後からインストールされたMODとまとめてアンインストールしてください！</messageBox_UninsNoneDONE>
+  <messageBox_NoSelectDONE>アンインストールするMODが選択されていません</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MODファイルツリーが見つかりません，アンインストールに失敗しました！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>MODインポート</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>MODSライブラリフォルダへインポートしました！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>同名のMODファイルが既にインストールされています，ファイルを確認してください！\n\n注意：zip圧縮ファイル名は圧縮ファイル内の基底フォルダ名と一致させ，既にインストールされたMODと同名にはできません</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MODのインポートに失敗しました！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>MODエクスポート</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>MODファイルを指定の場所へエクスポートしました！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>エクスポートするMODが選択されていません！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MODのエクスポートに失敗しました！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>MOD削除</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>MODライブラリから選択したMODファイルを削除しました！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>削除するMODが選択されていません！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MODの削除に失敗しました！</messageBox_DeleteMODError>
+  <messageBox_ExitAppTitle>プログラム終了</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>アプリケーションを終了しますか？</messageBox_ExitApp>
+</AppLanguage>
