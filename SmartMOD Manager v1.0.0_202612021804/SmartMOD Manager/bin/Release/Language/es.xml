@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0</Main>
+  <toolStripDropDownButton_GameList>Cambiar juego (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripButton_AddGame>Agregar juego (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>Importar MOD (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>Exportar MOD (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_SetupMOD>Instalar MOD (&amp;S)</toolStripButton_SetupMOD>
+  <toolStripButton_UninsMOD>Desinstalar MOD (&amp;U)</toolStripButton_UninsMOD>
+  <toolStripButton_DeleteMOD>Eliminar MOD (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>Actualizar interfaz (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>Modo de visualización (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>Acerca de (&amp;I)</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>Mostrar biblioteca de MOD como iconos</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>Mostrar biblioteca de MOD como lista</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>Mostrar biblioteca instalada como iconos</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>Mostrar biblioteca instalada como lista</toolStripMenuItem_ShowListDONE>
+  <toolStripLabel_MODPath>Biblioteca de MOD:</toolStripLabel_MODPath>
+  <toolStripButton_OpenGameFolder>Abrir carpeta del juego (&amp;G)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>Abrir carpeta de MOD (&amp;M)</toolStripButton_OpenMODSFolder>
+  <toolStripStatusLabel_info>Procesando tarea</toolStripStatusLabel_info>
+  <About>Acerca de</About>
+  <label_Title>SmartMOD Manager v1.0.0 \nGestor offline de MOD para juegos</label_Title>
+  <richTextBox_Info>(1) Descripción del software:\n    Se trata de un gestor de archivos MOD offline, gratuito y de código abierto. Permite gestionar varios juegos al mismo tiempo, importar archivos MOD en formato ZIP a la biblioteca de MOD del juego y exportar archivos MOD en formato ZIP. Al instalar un MOD del juego realiza copias de seguridad de los archivos que serán reemplazados. Al desinstalar restaura automáticamente los archivos originales y desinstala automáticamente los MOD afectados por dependencias. Está desarrollado en C# basado en .NET Framework 4.5.\n    El archivo ejecutable EXE no depende de archivos externos. Todos los recursos necesarios se cargan en tiempo de ejecución para un funcionamiento ligero y portátil.\n\n    Este software se rige por la licencia de código abierto [GPL‑3.0 (GNU General Public License v3.0)]. El código fuente está disponible en [GitHub]. Puede usar, modificar y distribuir libremente este software dentro de los límites de la licencia.\n\n(2) Descripción de funciones:\n    [Agregar juego] Permite agregar distintos juegos para gestionarlos por separado.\n    [Cambiar juego] Permite alternar entre diferentes juegos para su gestión.\n    [Importar MOD] Importa recursos MOD en formato ZIP a la biblioteca de MOD del juego. También puede arrastrar y soltar paquetes ZIP directamente sobre la aplicación para importarlos.\n    [Exportar MOD] Exporta un MOD como archivo comprimido ZIP.\n    [Instalar MOD] Instala el MOD seleccionado de la biblioteca dentro del juego, realizando copia de seguridad de los archivos que serán reemplazados.\n    [Desinstalar MOD] Desinstala el MOD instalado en el juego, restaura los archivos originales. Comprueba si el MOD es requisito previo para otros MOD instalados después y los desinstala conjuntamente para evitar errores.\n    [Eliminar MOD] Elimina el MOD seleccionado de la biblioteca de MOD del juego.\n    [Actualizar interfaz] Actualiza la visualización de las listas.\n\n(3) Información de versión:\n    Primera compilación: 21 de noviembre de 2026\n    Autor: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>Cerrar(&amp;C)</button_Close>
+  <messageBox_ShutdownTitle>Aviso de uso</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. Al gestionar MOD con este software asegúrese de cerrar completamente el juego correspondiente. Ningún archivo de juego o MOD debe estar abierto ni ocupado por otros procesos para evitar corrupción de archivos.\n 2. Es recomendable cerrar sesión de Windows y volver a iniciarla antes de continuar.\n\nAviso: Si selecciona «Sí», se cerrará su sesión de Windows.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>Agregar juego</messageBox_AddGameTitle>
+  <messageBox_AddGame>No se encontraron entradas de juegos. Todavía no ha agregado ningún juego al gestor de MOD. ¿Desea agregar uno manualmente ahora?\n\nAviso: Si selecciona «No», se usará la carpeta del programa como directorio del juego.</messageBox_AddGame>
+  <messageBox_NoAddGame>Este juego ya ha sido agregado, no es necesario volver a añadirlo.</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>Instalar MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>No se ha seleccionado ningún MOD para instalar.</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>No se encontró la estructura de archivos del MOD, fallo en la instalación.</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>Desinstalar MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>El MOD seleccionado es requisito previo de otros MOD instalados posteriormente. Para evitar errores de ejecución es necesario eliminarlos también. ¿Desea eliminar conjuntamente estos MOD posteriores?\n\nAviso: Si selecciona «No», no se realizará ninguna acción.</messageBox_NoSelectLastDONE>
+  <messageBox_DeleteEmptyFolder>Desinstalación de MOD finalizada. ¿Desea limpiar las carpetas vacías restantes en el directorio del juego?\n\nAviso: Si selecciona «No», no se realizará ninguna acción.</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNoneDONE>No se desinstaló ningún MOD. Debe desinstalar también los MOD dependientes instalados después.</messageBox_UninsNoneDONE>
+  <messageBox_NoSelectDONE>No se ha seleccionado ningún MOD para desinstalar.</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>No se encontró la estructura de archivos del MOD, fallo en la desinstalación.</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>Importar MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>Importado correctamente a la carpeta de biblioteca MODS.</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>Ya existe un MOD instalado con el mismo nombre, revise los archivos.\n\nAviso: El nombre del archivo ZIP debe coincidir con el nombre del directorio base dentro del archivo comprimido y no puede coincidir con ningún MOD ya instalado.</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>Fallo al importar el MOD.</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>Exportar MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>Archivo MOD exportado correctamente a la ubicación de destino.</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>No se ha seleccionado ningún MOD para exportar.</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>Fallo al exportar el MOD.</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>Eliminar MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>El MOD seleccionado se eliminó correctamente de la biblioteca de MOD.</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>No se ha seleccionado ningún MOD para eliminar.</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>Fallo al eliminar el MOD.</messageBox_DeleteMODError>
+  <messageBox_ExitAppTitle>Salir del programa</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>¿Desea cerrar la aplicación?</messageBox_ExitApp>
+</AppLanguage>
