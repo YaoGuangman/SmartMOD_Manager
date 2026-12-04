@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0（遊戲MOD檔案管理員）</Main>
+  <toolStripDropDownButton_GameList>切換遊戲 (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>編輯遊戲清單 (&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>新增遊戲 (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>匯入MOD (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>匯出MOD (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>安裝MOD (&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>解除安裝MOD (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>刪除MOD (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>重新整理介面 (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>顯示模式 (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>關於 (&amp;I)</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>MOD庫顯示為圖示</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>MOD庫顯示為清單</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>已安裝庫顯示為圖示</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>已安裝庫顯示為清單</toolStripMenuItem_ShowListDONE>
+  <toolStripLabel_GameFolder>遊戲目錄：</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>開啟遊戲目錄 (&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>開啟MOD目錄 (&amp;M)</toolStripButton_OpenMODSFolder>
+  <About>關於</About>
+  <label_Title>SmartMOD Manager v1.0.0 \n遊戲MOD檔案管理員</label_Title>
+  <richTextBox_Info>（1）、軟體介紹：\n    本軟體是一套開源免費的離線MOD檔案管理員，可以同時管理多個遊戲，將ZIP格式MOD匯入遊戲MOD庫、匯出ZIP格式的MOD檔案。可安裝與解除安裝遊戲MOD，安裝MOD的同時會備份遊戲內將被置換的檔案；解除安裝時會自動還原原始檔案，並自動連帶解除安裝受影響的相依MOD。開發語言為C#，基於.NETFramework4.5版本開發。\n    本軟體的EXE執行檔不依賴任何外部檔案，所需檔案會於執行時釋放，可實現輕量化、可攜式執行。\n    本軟體遵循 [GPL‑3.0（GNU General Public License v3.0）] 開源授權協議，原始碼可於 [ GitHub ] 取得。您可在協議許可範圍內自由使用、修改與散佈本軟體。\n\n（2）、功能介紹：\n    [新增遊戲] 可新增不同遊戲，方便分別管理各款遊戲\n    [切換遊戲] 切換不同遊戲進行管理\n    [編輯遊戲清單] 修改已新增遊戲清單的設定檔\n    [開啟遊戲目錄] 開啟目前遊戲目錄資料夾\n    [匯入MOD] 將ZIP格式的MOD資源匯入遊戲MOD庫。也可直接將ZIP格式MOD壓縮包拖曳至軟體視窗完成匯入\n    [匯出MOD] 將MOD匯出為ZIP壓縮檔\n    [開啟MOD目錄] 開啟存放尚未安裝MOD的資料夾\n    [安裝MOD] 將MOD庫內的MOD安裝至遊戲中。安裝過程會備份將被覆寫的遊戲檔案\n    [解除安裝MOD] 移除已安裝的遊戲MOD，還原遊戲原始檔案。程式會偵測待解除安裝的MOD是否為後續安裝MOD的相依項目，並連帶解除安裝後續安裝的MOD，避免發生錯誤\n    [刪除MOD] 從遊戲MOD庫刪除選取的MOD\n    [重新整理介面] 重新整理清單顯示內容\n    [顯示模式] 切換軟體顯示模式與語言設定\n\n（3）、軟體資訊：\n    首次編譯：2026年11月21日\n    作者：姚廣滿（Matt.Yao）\n  </richTextBox_Info>
+  <button_Close>關閉(&amp;C)</button_Close>
+  <messageBox_ShutdownTitle>使用提示</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1、使用本軟體管理MOD時，請務必關閉對應的遊戲程式，確認遊戲與MOD相關檔案沒有被開啟或被背景程式佔用，防止檔案損毀。\n 2、登出後重新登入Windows系統，有機會解決部分問題。\n\n注意：如果選擇「是」，將會登出Windows系統。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>新增遊戲</messageBox_AddGameTitle>
+  <messageBox_AddGame>偵測不到遊戲清單，您尚未新增任何遊戲至MOD管理員，是否要手動新增遊戲？\n\n注意：如果選擇「否」，將會以應用程式所在目錄做為遊戲目錄。</messageBox_AddGame>
+  <messageBox_NoAddGame>此遊戲已經新增過，不可重複新增！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>安裝MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>尚未選取任何要安裝的MOD！</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>找不到MOD檔案樹，安裝失敗！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>解除安裝MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>您選取的MOD是後續安裝MOD的相依項目，為避免後續MOD執行發生錯誤，必須連同後續安裝的MOD一併刪除，是否要連帶刪除後續安裝的MOD？\n\n注意：如果選擇「否」，將不會執行任何動作。</messageBox_NoSelectLastDONE>
+  <messageBox_DeleteEmptyFolder>MOD解除安裝完成，是否要清理遊戲目錄內殘留的空資料夾？\n\n注意：如果選擇「否」，將不會執行任何動作。</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNoneDONE>沒有解除安裝任何MOD，您必須連同後續相依的MOD一併解除安裝！</messageBox_UninsNoneDONE>
+  <messageBox_NoSelectDONE>尚未選取任何要解除安裝的MOD</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>找不到MOD檔案樹，解除安裝失敗！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>匯入MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>已成功匯入至MODS庫資料夾！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>已安裝同名的MOD檔案，請檢查檔案！\n\n注意：ZIP壓縮檔名必須與壓縮包內的基底目錄名稱一致，且不可與已安裝的MOD同名</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MOD匯入失敗！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>匯出MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>已成功將MOD檔案匯出至指定位置！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>尚未選取任何要匯出的MOD！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MOD匯出失敗！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>刪除MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>已成功從MOD庫刪除選取的MOD檔案！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>尚未選取任何要刪除的MOD！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MOD刪除失敗！</messageBox_DeleteMODError>
+  <messageBox_ExitAppTitle>結束程式</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>確定要結束應用程式嗎？</messageBox_ExitApp>
+</AppLanguage>

@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0 (Spiel-MOD-Dateimanager)</Main>
+  <toolStripDropDownButton_GameList>Spiel wechseln (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>Spieleliste bearbeiten (&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>Spiel hinzufügen (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>MOD importieren (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>MOD exportieren (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>MOD installieren (&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>MOD deinstallieren (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>MOD löschen (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>Ansicht aktualisieren (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>Ansichtsmodus (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>Über (&amp;I)</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>MOD-Bibliothek als Symbole anzeigen</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>MOD-Bibliothek als Liste anzeigen</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>Installierte Bibliothek als Symbole anzeigen</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>Installierte Bibliothek als Liste anzeigen</toolStripMenuItem_ShowListDONE>
+  <toolStripLabel_GameFolder>Spielverzeichnis:</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>Spielverzeichnis öffnen (&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>MOD-Verzeichnis öffnen (&amp;M)</toolStripButton_OpenMODSFolder>
+  <About>Über</About>
+  <label_Title>SmartMOD Manager v1.0.0 \nSpiel-MOD-Dateimanager</label_Title>
+  <richTextBox_Info>(1) Softwarevorstellung:\n    Diese Software ist ein kostenloser, offline nutzbarer MOD-Dateimanager mit offenem Quellcode. Sie ermöglicht die gleichzeitige Verwaltung mehrerer Spiele, den Import von ZIP-formatierten MODs in die MOD-Bibliothek des Spiels sowie den Export von MODs als ZIP-Datei. Beim Installieren und Deinstallieren von Spiel-MODs werden die vom Spiel ersetzten Dateien automatisch gesichert und beim Deinstallieren wiederhergestellt; betroffenene nachfolgende MODs werden automatisch mit deinstalliert. Die Entwicklung erfolgte in C# auf Basis von .NET Framework 4.5.\n    Die EXE der Software läuft ohne externe Dateien; alle benötigten Dateien werden zur Laufzeit entpackt, was einen schlanken, portablen Betrieb ermöglicht.\n    Diese Software unterliegt der Open-Source-Lizenz [GPL-3.0 (GNU General Public License v3.0)]. Der Quellcode ist auf [GitHub] erhältlich. Sie dürfen die Software im Rahmen der Lizenzbedingungen frei verwenden, ändern und weiterverbreiten.\n\n(2) Funktionsübersicht:\n    [Spiel hinzufügen] Verschiedene Spiele hinzufügen, um sie getrennt zu verwalten.\n    [Spiel wechseln] Zu einem anderen Spiel wechseln, um es zu verwalten.\n    [Spieleliste bearbeiten] Die Konfigurationsdatei der bereits hinzugefügten Spieleliste ändern.\n    [Spielverzeichnis öffnen] Das aktuelle Spielverzeichnis öffnen.\n    [MOD importieren] MOD-Ressourcen im ZIP-Format in die MOD-Bibliothek des Spiels importieren. ZIP-MOD-Pakete können auch per Drag-and-drop in die Software importiert werden.\n    [MOD exportieren] MOD als ZIP-Archiv exportieren.\n    [MOD-Verzeichnis öffnen] Das aktuelle Verzeichnis der nicht installierten MOD-Bibliothek öffnen.\n    [MOD installieren] MODs aus der MOD-Bibliothek in das Spiel installieren; dabei werden die im Spiel ersetzten Dateien gesichert.\n    [MOD deinstallieren] Installierte MODs aus dem Spiel deinstallieren; dabei werden die ursprünglichen Spieldateien wiederhergestellt. Es wird geprüft, ob der MOD eine Voraussetzung für andere MODs ist, und später installierte MODs werden ebenfalls deinstalliert, um Fehler zu vermeiden.\n    [MOD löschen] Den in der MOD-Bibliothek ausgewählten MOD löschen.\n    [Ansicht aktualisieren] Die Listenanzeige aktualisieren.\n    [Ansichtsmodus] Den aktuellen Anzeige- und Sprachmodus der Software wechseln.\n\n(3) Softwareinformationen:\n    Erstkompilierung: 21. November 2026\n    Autor: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>Schließen (&amp;C)</button_Close>
+  <messageBox_ShutdownTitle>Hinweis zur Verwendung</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. Wenn Sie MODs mit dieser Software verwalten, stellen Sie sicher, dass die relevanten Spielprozesse geschlossen sind und keine Spiel- oder MOD-Ressourcdateien geöffnet oder im Hintergrund belegt werden, um Dateifehler zu vermeiden.\n 2. Eine Abmeldung und erneute Anmeldung am Windows-System kann eine gute Lösung sein.\n\nHinweis: Wenn Sie „Ja“ wählen, wird Windows abgemeldet.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>Spiel hinzufügen</messageBox_AddGameTitle>
+  <messageBox_AddGame>Es wurde keine Spieleliste gefunden. Sie haben noch kein Spiel zum MOD-Manager hinzugefügt. Möchten Sie jetzt eines manuell hinzufügen?\n\nHinweis: Wenn Sie „Nein“ wählen, gilt das Verzeichnis der Anwendung als Spielverzeichnis.</messageBox_AddGame>
+  <messageBox_NoAddGame>Dieses Spiel wurde bereits hinzugefügt und muss nicht erneut hinzugefügt werden!</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>MOD installieren</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>Keine MODs zur Installation ausgewählt!</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MOD-Dateistruktur nicht gefunden, Installation fehlgeschlagen!</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>MOD deinstallieren</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>Der ausgewählte MOD ist eine Voraussetzung für später installierte MODs. Damit diese weiterhin fehlerfrei laufen, müssen sie möglicherweise ebenfalls entfernt werden. Möchten Sie die später installierten MODs zusammen löschen?\n\nHinweis: Wenn Sie „Nein“ wählen, wird nichts unternommen.</messageBox_NoSelectLastDONE>
+  <messageBox_DeleteEmptyFolder>MOD wurde deinstalliert. Möchten Sie verbleibende leere Ordner im Spielverzeichnis bereinigen?\n\nHinweis: Wenn Sie „Nein“ wählen, wird nichts unternommen.</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNoneDONE>Es wurde kein MOD deinstalliert. Sie müssen auch die später installierten MODs deinstallieren!</messageBox_UninsNoneDONE>
+  <messageBox_NoSelectDONE>Keine MODs zur Deinstallation ausgewählt</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MOD-Dateistruktur nicht gefunden, Deinstallation fehlgeschlagen!</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>MOD importieren</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>Erfolgreich in den MODS-Bibliotheksordner importiert!</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>Es wurde bereits eine gleichnamige MOD-Datei installiert. Bitte überprüfen Sie die Datei!\n\nHinweis: Der Name des ZIP-Archivs muss dem Namen des Basisordners im Archiv entsprechen und darf nicht mit einem bereits installierten MOD übereinstimmen</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MOD-Import fehlgeschlagen!</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>MOD exportieren</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>MOD-Datei erfolgreich an den angegebenen Ort exportiert!</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>Keine MODs zum Exportieren ausgewählt!</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MOD-Export fehlgeschlagen!</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>MOD löschen</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>Ausgewählte MOD-Datei erfolgreich aus der MOD-Bibliothek gelöscht!</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>Keine MODs zum Löschen ausgewählt!</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MOD-Löschung fehlgeschlagen!</messageBox_DeleteMODError>
+  <messageBox_ExitAppTitle>Anwendung beenden</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>Möchten Sie die Anwendung wirklich beenden?</messageBox_ExitApp>
+</AppLanguage>
