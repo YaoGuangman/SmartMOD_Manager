@@ -1,0 +1,54 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0</Main>
+  <toolStripDropDownButton_GameList>게임 전환 (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>게임 목록 편집 (&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>게임 추가 (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>MOD 가져오기 (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>MOD 내보내기 (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>MOD 설치 (&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>MOD 제거 (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>MOD 삭제 (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>화면 새로고침 (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>표시 모드 (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>정보 (&amp;I)</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>MOD 라이브러리를 아이콘으로 표시</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>MOD 라이브러리를 목록으로 표시</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>설치된 라이브러리를 아이콘으로 표시</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>설치된 라이브러리를 목록으로 표시</toolStripMenuItem_ShowListDONE>
+  <toolStripLabel_GameFolder>게임 디렉터리：</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>게임 디렉터리 열기 (&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>MOD 디렉터리 열기 (&amp;M)</toolStripButton_OpenMODSFolder>
+  <About>정보</About>
+  <label_Title>SmartMOD Manager v1.0.0 \n게임 MOD 파일 관리자</label_Title>
+  <richTextBox_Info>(1). 소프트웨어 소개:\n    본 소프트웨어는 오픈소스 무료 오프라인 MOD 파일 관리자입니다. 여러 게임을 동시에 관리할 수 있으며 ZIP 형식 MOD를 게임 MOD 라이브러리로 가져오고 ZIP 형식으로 MOD 파일을 내보낼 수 있습니다. 게임 MOD를 설치 및 제거할 수 있으며 MOD 설치 시 교체될 게임 파일을 백업합니다. 제거 시 원본 게임 파일을 자동으로 복원하고 영향받는 종속 MOD도 함께 제거합니다. C#으로 개발되었으며 .NET Framework 4.5 기반으로 동작합니다.\n    본 소프트웨어 EXE는 외부 파일에 의존하지 않으며 필요한 파일은 실행 시 해제되어 가볍고 휴대 가능하게 실행할 수 있습니다.\n    본 소프트웨어는 [GPL‑3.0(GNU General Public License v3.0)] 오픈소스 라이선스를 따릅니다. 소스 코드는 [ GitHub ]에서 얻을 수 있습니다. 라이선스 허용 범위 내에서 자유롭게 사용, 수정 및 배포할 수 있습니다.\n\n(2). 기능 소개:\n    [게임 추가] 다른 게임을 추가하여 개별적으로 관리합니다\n    [게임 전환] 관리 대상 게임을 전환합니다\n    [게임 목록 편집] 추가된 게임 목록 설정 파일을 수정합니다\n    [게임 디렉터리 열기] 현재 게임 폴더를 엽니다\n    [MOD 가져오기] ZIP 형식 MOD 리소스를 MOD 라이브러리로 가져옵니다. ZIP MOD 패키지를 소프트웨어에 드래그 앤 드롭해도 가져올 수 있습니다\n    [MOD 내보내기] MOD를 ZIP 압축 파일로 내보냅니다\n    [MOD 디렉터리 열기] 설치되지 않은 MOD 라이브러리 폴더를 엽니다\n    [MOD 설치] MOD 라이브러리의 MOD를 게임에 설치합니다. 설치 시 덮어쓰여지는 게임 파일을 백업합니다\n    [MOD 제거] 게임에 설치된 MOD를 제거하고 원본 게임 파일을 복원합니다. 제거 대상 MOD가 나중에 설치된 MOD의 종속 요소일 경우 오류 방지를 위해 후속 MOD도 함께 제거합니다\n    [MOD 삭제] MOD 라이브러리에서 선택한 MOD를 삭제합니다\n    [화면 새로고침] 목록 표시를 갱신합니다\n    [표시 모드] 소프트웨어 표시 방식과 언어 설정을 전환합니다\n\n(3). 소프트웨어 정보:\n    최초 컴파일：2026년 11월 21일\n    저자：야오광만（Matt.Yao）\n  </richTextBox_Info>
+  <button_Close>닫기(&amp;C)</button_Close>
+  <messageBox_ShutdownTitle>사용 안내</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. 본 소프트웨어로 MOD를 관리할 때 관련 게임 프로세스를 완전히 종료하고 게임 또는 MOD 리소스 파일이 열리거나 백그라운드에서 점유되지 않았는지 확인하십시오. 파일 손상을 일으킬 수 있습니다.\n  2. Windows에서 로그오프 후 다시 로그인하면 문제가 해결될 수 있습니다.\n\n참고: "예"를 선택하면 Windows 시스템에서 로그오프됩니다.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>게임 추가</messageBox_AddGameTitle>
+  <messageBox_AddGame>게임 목록을 찾을 수 없습니다. MOD 관리자에 추가된 게임이 없습니다. 지금 수동으로 추가하시겠습니까?\n\n참고: "아니요"를 선택하면 애플리케이션 자체 디렉터리가 게임 디렉터리로 사용됩니다.</messageBox_AddGame>
+  <messageBox_NoAddGame>이 게임은 이미 추가되었습니다. 중복 추가할 수 없습니다!</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>MOD 설치</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>설치할 MOD가 선택되지 않았습니다!</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MOD 파일 트리를 찾을 수 없어 설치에 실패했습니다!</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>MOD 제거</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>선택한 MOD는 나중에 설치된 MOD의 종속 항목입니다. 후속 MOD 실행 오류를 방지하기 위해 해당 MOD도 함께 삭제해야 합니다. 나중에 설치한 MOD도 함께 제거하시겠습니까?\n\n참고: "아니요"를 선택하면 아무 작업도 수행하지 않습니다.</messageBox_NoSelectLastDONE>
+  <messageBox_DeleteEmptyFolder>MOD 제거가 완료되었습니다. 게임 디렉터리에 남아있는 빈 폴더를 정리하시겠습니까?\n\n참고: "아니요"를 선택하면 아무 작업도 수행하지 않습니다.</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNoneDONE>MOD가 제거되지 않습니다. 후속 종속 MOD도 함께 제거해야 합니다!</messageBox_UninsNoneDONE>
+  <messageBox_NoSelectDONE>제거할 MOD가 선택되지 않았습니다</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MOD 파일 트리를 찾을 수 없어 제거에 실패했습니다!</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>MOD 가져오기</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>MODS 라이브러리 폴더에 정상적으로 가져왔습니다!</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>동일한 이름의 MOD가 이미 설치되어 있습니다. 파일을 확인하십시오!\n\n참고: ZIP 압축 파일 이름은 압축 파일 내부 기본 디렉터리 이름과 일치해야 하며 이미 설치된 MOD와 이름이 충돌하면 안 됩니다.</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MOD 가져오기에 실패했습니다!</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>MOD 내보내기</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>지정한 위치로 MOD 파일을 정상적으로 내보냈습니다!</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>내보낼 MOD가 선택되지 않았습니다!</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MOD 내보내기에 실패했습니다!</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>MOD 삭제</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>MOD 라이브러리에서 선택한 MOD를 정상적으로 삭제했습니다!</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>삭제할 MOD가 선택되지 않았습니다!</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MOD 삭제에 실패했습니다!</messageBox_DeleteMODError>
+  <messageBox_ExitAppTitle>프로그램 종료</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>애플리케이션을 종료하시겠습니까?</messageBox_ExitApp>
+</AppLanguage>
