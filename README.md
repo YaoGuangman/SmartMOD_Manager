@@ -62,7 +62,8 @@ It is licensed under ​**GPL‑3.0 (GNU General Public License v3.0)**​. The 
 
 ## Software Details
 
-First compiled: November 21, 2026 Author: Yao Guangman (Matt.Yao)
+First compiled: November 21, 2026 
+Author: Yao Guangman (Matt.Yao)
 
 ## 游戏界面：
-![图片][https://img2024.cnblogs.com/blog/133956/202612/133956-20261206161658312-586494850.png "title")
+![图片](https://img2024.cnblogs.com/blog/133956/202612/133956-20261206161658312-586494850.png "title")
