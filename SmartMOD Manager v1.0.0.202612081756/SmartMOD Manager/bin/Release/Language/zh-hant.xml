@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0.202612081756</Main>
+  <toolStripDropDownButton_GameList>切換遊戲(&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>編輯遊戲清單(&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>新增遊戲(&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>匯入 MOD(&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>匯出 MOD(&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>安裝 MOD(&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>解除安裝 MOD(&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>刪除 MOD(&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>重新整理檢視(&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>選項(&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>關於(&amp;I)</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>以圖示顯示 MOD 程式庫</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>以清單顯示 MOD 程式庫</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>以圖示顯示已安裝程式庫</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>以清單顯示已安裝程式庫</toolStripMenuItem_ShowListDONE>
+  <toolStripMenuItem_InstallOption>安裝/解除安裝模式</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>關聯模式</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>嚴格模式</toolStripMenuItem_Severe>
+  <toolStripLabel_GameFolder>遊戲資料夾：</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>開啟遊戲資料夾(&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>開啟 MOD 資料夾(&amp;M)</toolStripButton_OpenMODSFolder>
+  <About>關於</About>
+  <label_Title>SmartMOD Manager v1.0.0 \n遊戲 MOD 檔案管理員</label_Title>
+  <richTextBox_Info>(1) 軟體總覽：\n    本軟體是一款免費、開源且離線的 MOD 檔案管理員。它可以同時管理多款遊戲，將 ZIP 格式的 MOD 匯入遊戲的 MOD 程式庫，並將 MOD 匯出為 ZIP 檔案。在安裝與解除安裝遊戲 MOD 時，它會備份將被取代的遊戲檔案，並在解除安裝時自動還原。此外，它也會自動解除安裝受影響的相關 MOD。本軟體使用 C# 語言基於 .NET Framework 4.5 開發。\n    本軟體的 EXE 檔案無需依賴外部檔案即可執行，所需檔案會在執行期間自動解壓縮，實現輕量且可攜的操作。\n\n    本軟體受 [GPL-3.0 (GNU 通用公共授權條款 v3.0)] 開源授權條款約束。原始碼可在 [GitHub] 取得。您可以依照授權條款自由使用、修改與散佈本軟體。\n\n(2) 功能介紹：\n    [新增遊戲] 新增不同的遊戲，以便更輕鬆地進行管理。\n    [切換遊戲] 在您想要管理的不同遊戲之間切換。\n    [編輯遊戲清單] 修改已新增遊戲清單的設定檔。\n    [開啟遊戲資料夾] 開啟目前的遊戲資料夾。\n    [匯入 MOD] 將 ZIP 格式的 MOD 資源匯入遊戲的 MOD 程式庫。將 ZIP 格式的 MOD 套件拖放至軟體視窗上，也可將其匯入 MOD 程式庫。\n    [匯出 MOD] 將 MOD 匯出為 ZIP 壓縮檔。\n    [開啟 MOD 資料夾] 開啟目前未安裝 MOD 的程式庫資料夾。\n    [安裝 MOD] 將程式庫中的 MOD 安裝至遊戲。安裝期間會備份將被取代的遊戲檔案。\n    [解除安裝 MOD] 解除安裝遊戲中已安裝的 MOD。解除安裝期間會還原原始遊戲檔案，並檢查該 MOD 是否為其他 MOD 的前置條件，同時解除安裝後續安裝的 MOD，以避免發生錯誤。\n    [刪除 MOD] 刪除 MOD 程式庫中所選取的 MOD。\n    [重新整理檢視] 重新整理清單顯示。\n    [安裝/解除安裝模式] 提供兩種 MOD 安裝/解除安裝模式（關聯模式：若後續安裝的 MOD 覆寫了此 MOD 的部分內容，則必須先將其解除安裝。嚴格模式：為避免後續 MOD 因依賴此 MOD 缺失的檔案而產生錯誤，必須解除安裝在此之後安裝的所有 MOD）。\n    [選項] 變更目前的顯示格式與軟體的語言類別。\n\n(3) 軟體資訊：\n    首次編譯：2026 年 11 月 21 日\n    作者：姚光滿 (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>關閉(&amp;C)</button_Close>
+  <messageBox_ShutdownTitle>使用警告</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. 使用本軟體管理 MOD 時，請務必確認與遊戲相關的處理序已結束，且遊戲檔案或 MOD 資源未在背景開啟或使用中，以避免檔案錯誤。\n 2. 在繼續之前，建議您先登出 Windows 系統，然後重新登入。\n\n注意：選取「是」代表您將登出 Windows。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>新增遊戲</messageBox_AddGameTitle>
+  <messageBox_AddGame>偵測到遊戲清單不存在。您尚未將任何遊戲新增至 MOD 管理員。是否要立即手動新增？\n\n注意：選取「否」代表將使用應用程式所在目錄作為遊戲資料夾。</messageBox_AddGame>
+  <messageBox_NoAddGame>此遊戲已新增，無需重複新增！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>安裝 MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>未選取要安裝的 MOD！</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>找不到 MOD 的檔案樹，安裝失敗！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>解除安裝 MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>在嚴格模式下，為避免後續安裝的 MOD 因依賴缺失的檔案而產生錯誤，必須解除安裝在此之後安裝的所有 MOD。是否继续操作？\n\n注意：選取「否」代表不執行任何操作。</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>在關聯模式下，由於部分後續安裝的 MOD 覆寫了此 MOD 的部分內容，必須先將其解除安裝才能解除安裝此 MOD。是否继续操作？\n\n注意：選取「否」代表不執行任何操作。</messageBox_HaveRelationDONE>
+  <messageBox_DeleteEmptyFolder>MOD 已成功解除安裝。是否要清理遊戲資料夾中剩餘的空資料夾？\n\n注意：選取「否」代表不執行任何操作。</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNone>未解除安裝任何 MOD。後續安裝的 MOD 也需要同時解除安裝！</messageBox_UninsNone>
+  <messageBox_NoSelectDONE>未選取要解除安裝的 MOD</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>找不到 MOD 的檔案樹，解除安裝失敗！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>匯入 MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>已成功匯入至 MODS 程式庫資料夾！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>已安裝同名的 MOD 檔案。請檢查該檔案！\n\n注意：ZIP 檔案名稱必須與檔案內基礎資料夾的名稱相符，且不得與已安裝的 MOD 同名。</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>匯入 MOD 失敗！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>匯出 MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>已成功將 MOD 匯出至指定位置！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>未選取要匯出的 MOD！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>匯出 MOD 失敗！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>刪除 MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>已成功從 MOD 程式庫刪除選取的 MOD！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>未選取要刪除的 MOD！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>刪除 MOD 失敗！</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>切換模式</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>已成功切換至關聯模式。在此模式下，解除安裝時只需解除安裝與目前 MOD 相關/受影響的 MOD。</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>切換至關聯模式失敗。若要切換模式，必須先解除安裝遊戲中所有已安裝的 MOD。請將其解除安裝後重試！</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>已成功切換至嚴格模式。在此模式下，解除安裝時必須解除安裝在此 MOD 之後安裝的所有 MOD。</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>切換至嚴格模式失敗。若要切換模式，必須先解除安裝遊戲中所有已安裝的 MOD。請將其解除安裝後重試！</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>結束程式</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>您確定要結束應用程式嗎？</messageBox_ExitApp>
+</AppLanguage>
