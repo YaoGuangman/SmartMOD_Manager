@@ -1,0 +1,63 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <Main>SmartMOD Manager v1.0.0.202612091730</Main>
+  <toolStripDropDownButton_GameList>ゲーム切替（&amp;T）</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>ゲームリスト編集（&amp;G）</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>ゲーム追加（&amp;A）</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>MODインポート（&amp;I）</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>MODエクスポート（&amp;E）</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>MODインストール（&amp;S）</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>MODアンインストール（&amp;U）</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>MOD削除（&amp;D）</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>表示更新（&amp;R）</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>オプション（&amp;V）</toolStripDropDownButton_Option>
+  <toolStripButton_About>バージョン情報（&amp;I）</toolStripButton_About>
+  <toolStripMenuItem_ShowIconMODS>MODライブラリをアイコン表示</toolStripMenuItem_ShowIconMODS>
+  <toolStripMenuItem_ShowListMODS>MODライブラリをリスト表示</toolStripMenuItem_ShowListMODS>
+  <toolStripMenuItem_ShowIconDONE>インストール済みライブラリをアイコン表示</toolStripMenuItem_ShowIconDONE>
+  <toolStripMenuItem_ShowListDONE>インストール済みライブラリをリスト表示</toolStripMenuItem_ShowListDONE>
+  <toolStripMenuItem_InstallOption>インストール/アンインストールモード</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>関連モード</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>厳格モード</toolStripMenuItem_Severe>
+  <toolStripLabel_GameFolder>ゲームフォルダ:</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>ゲームフォルダを開く（&amp;O）</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>MODフォルダを開く（&amp;M）</toolStripButton_OpenMODSFolder>
+  <About>バージョン情報</About>
+  <label_Title>SmartMOD Manager v1.0.0 \nゲーム用MODファイルマネージャー</label_Title>
+  <richTextBox_Info>(1) ソフトウェア概要:\n    本ソフトウェアは、無料・オープンソース・オフラインで動作するMODファイルマネージャーです。複数のゲームを同時に管理でき、ZIP形式のMODをゲームのMODライブラリにインポートしたり、MODをZIPファイルとしてエクスポートしたりできます。ゲームのMODをインストールおよびアンインストールする際、置き換えられるゲームファイルをバックアップし、アンインストール時に自動的に復元します。また、関連付けられている影響を受けるMODも自動的にアンインストールします。本ソフトウェアは、.NET Framework 4.5 をベースに C# で開発されました。\n    本ソフトウェアの EXE は外部ファイルに依存せず実行可能であり、必要なファイルは実行時に展開されるため、軽量かつポータブルな動作が可能です。\n\n    本ソフトウェアはオープンソースライセンス [GPL-3.0 (GNU General Public License v3.0)] の対象となります。ソースコードは [GitHub] で入手可能です。ライセンスの条件に従って、本ソフトウェアを自由に使用、修改、配布することができます。\n\n(2) 機能紹介:\n    [ゲーム追加] 異なるゲームを追加して、より簡単に管理できます。\n    [ゲーム切替] 管理対象の異なるゲームを切り替えることができます。\n    [ゲームリスト編集] 既に追加済みのゲームリストの設定ファイルを修正できます。\n    [ゲームフォルダを開く] 現在のゲームフォルダを開きます。\n    [MODインポート] ZIP形式のMODリソースをゲームのMODライブラリにインポートします。ZIP形式のMODパッケージをソフトウェア上にドラッグ＆ドロップしてもMODライブラリにインポートされます。\n    [MODエクスポート] MODをZIP圧縮ファイルとしてエクスポートします。\n    [MODフォルダを開く] 未インストールのMODライブラリの現在のフォルダを開きます。\n    [MODインストール] MODライブラリからゲームにMODをインストールします。インストール中、置き換えられるゲームファイルのバックアップが作成されます。\n    [MODアンインストール] ゲームにインストールされたMODをアンインストールします。アンインストール中、元のゲームファイルを復元し、そのMODが他のMODの前提条件となっているかを確認し、エラーを避けるために後からインストールされたMODも同時にアンインストールします。\n    [MOD削除] MODライブラリで選択されたMODを削除します。\n    [表示更新] リスト表示を更新します。\n    [インストール/アンインストールモード] MODのインストール/アンインストールに2つのモードを提供します（関連モード：後からインストールされたMODが本MODの一部を上書きしている場合、アンインストール前にそれらも一緒にアンインストールする必要があります。厳格モード：後続のMODが本MODの欠落ファイルに依存してエラーになるのを防ぐため、本MODの後にインストールされた全てのMODをアンインストールする必要があります）。\n    [オプション] 現在の表示形式とソフトウェアの言語カテゴリを変更します。\n\n(3) ソフトウェア情報:\n    初回ビルド: 2026年11月21日\n    作者: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>閉じる（&amp;C）</button_Close>
+  <messageBox_ShutdownTitle>使用に関する注意</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. 本ソフトウェアでMODを管理する際は、ゲーム関連のプロセスが終了しており、ゲームファイルやMODリソースがバックグラウンドで開かれたり占有されていないことを確認してください。これによりファイルエラーを防ぐことができます。\n 2. 続行する前に、Windowsシステムから一度サインアウトしてから再サインインすることをお勧めします。\n\n注意: 「はい」を選択した場合、Windowsからサインアウトすることを意味します。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>ゲーム追加</messageBox_AddGameTitle>
+  <messageBox_AddGame>ゲームリストが存在しないことが検出されました。まだMODマネージャーにゲームを追加していません。今すぐ手動で追加しますか？\n\n注意: 「いいえ」を選択した場合、アプリケーションが存在するディレクトリがゲームフォルダとして使用されます。</messageBox_AddGame>
+  <messageBox_NoAddGame>このゲームは既に追加されています。再追加の必要はありません！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>MODインストール</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>インストールするMODが選択されていません！</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MODのファイルツリーが見つかりません。インストールに失敗しました！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>MODアンインストール</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>厳格モードでは、後からインストールされたMODが欠落ファイルに依存してエラーになるのを防ぐため、本MODの後にインストールされた全てのMODをアンインストールする必要があります。続ける？\n\n注意: 「いいえ」を選択した場合、何も操作が行われないことを意味します。</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>関連モードでは、後からインストールされた一部のMODが本MODの一部を上書きしているため、本MODをアンインストールする前にそれらをアンインストールする必要があります。続ける？\n\n注意: 「いいえ」を選択した場合、何も操作が行われないことを意味します。</messageBox_HaveRelationDONE>
+  <messageBox_DeleteEmptyFolder>MODのアンインストールに成功しました。ゲームフォルダに残っている空のフォルダを整理しますか？\n\n注意: 「いいえ」を選択した場合、何も操作が行われないことを意味します。</messageBox_DeleteEmptyFolder>
+  <messageBox_UninsNoneDONE>MODがアンインストールされていません！</messageBox_UninsNoneDONE>
+  <messageBox_NoSelectDONE>アンインストールするMODが選択されていません</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MODのファイルツリーが見つかりません。アンインストールに失敗しました！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>MODインポート</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>MODSライブラリフォルダへのインポートに成功しました！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>同じ名前のMODファイルがインストールされています。ファイルを確認してください！\n\n注意: ZIPファイル名は、ファイル内のベースフォルダ名と一致させる必要があり、既にインストールされているMODと同じ名前にはできません。</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MODのインポートに失敗しました！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>MODエクスポート</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>指定された場所へのMODのエクスポートに成功しました！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>エクスポートするMODが選択されていません！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MODのエクスポートに失敗しました！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>MOD削除</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>選択されたMODのMODライブラリからの削除に成功しました！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>削除するMODが選択されていません！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MODの削除に失敗しました！</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>モード切替</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>関連モードへの切替に成功しました。関連モードでは、アンインストール時に、現在のMODに関連付けられている/影響を受けているMODのみをアンインストールする必要があります。</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>関連モードへの切替に失敗しました。モードを変更するには、まずゲームにインストールされている全てのMODをアンインストールする必要があります。アンインストールして再試行してください！</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>厳格モードへの切替に成功しました。厳格モードでは、アンインストール時に、本MODの後にインストールされた全てのMODをアンインストールする必要があります。</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>厳格モードへの切替に失敗しました。モードを変更するには、まずゲームにインストールされている全てのMODをアンインストールする必要があります。アンインストールして再試行してください！</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>プログラム終了</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>アプリケーションを終了してもよろしいですか？</messageBox_ExitApp>
+</AppLanguage>
