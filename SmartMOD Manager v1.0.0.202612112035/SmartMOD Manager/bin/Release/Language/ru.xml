@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.0.0.202612112035</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>Сменить игру (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>Редактировать список игр (&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>Добавить игру (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>Импортировать MOD (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>Экспортировать MOD (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>Установить MOD (&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>Удалить MOD (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>Удалить файл MOD (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>Обновить интерфейс (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>Опции (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>О программе (&amp;I)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>Отключить предупреждение о завершении работы Windows</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>Автоудаление пустых папок после удаления</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>Режим установки/удаления</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>Связанный режим</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>Строгий режим</toolStripMenuItem_Severe>
+  <toolStripLabel_GameFolder>Каталог игры:</toolStripLabel_GameFolder>
+  <toolStripMenuItem_ViewMode>Режим отображения</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>Отображать библиотеку MOD как иконки</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>Отображать библиотеку MOD как список</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>Отображать установленную библиотеку как иконки</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>Отображать установленную библиотеку как список</toolStripMenuItem_DONEList>
+  <!--工具栏2内容-->
+  <toolStripButton_OpenGameFolder>Открыть каталог игры (&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>Открыть каталог MOD (&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>О программе</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager v1.0.0 \nМенеджер файлов MOD для игр</label_Title>
+  <richTextBox_Info>(1) Обзор программы:\n    Данная программа является бесплатным менеджером файлов MOD с открытым исходным кодом, который можно использовать в автономном режиме. Она позволяет одновременно управлять несколькими играми, импортировать MOD-файлы в формате ZIP в библиотеку MOD игры и экспортировать MOD в виде ZIP-архивов. Поддерживаются установка и удаление MOD; при установке создаются резервные копии заменяемых файлов игры, а при удалении оригинальные файлы автоматически восстанавливаются, при этом затронутые связанные MOD также автоматически удаляются. Разработано на языке C# на базе .NET Framework 4.5.\n    Файл EXE не зависит от внешних файлов и может работать автономно; необходимые файлы разворачиваются во время выполнения, что обеспечивает легковесность и портативность.\n    Данное программное обеспечение распространяется в соответствии с лицензией открытого исходного кода [GPL‑3.0 (GNU General Public License v3.0)], исходный код доступен на [ GitHub ]. Вы можете свободно использовать, изменять и распространять данную программу в рамках лицензии.\n\n(2) Описание функций:\n    [Добавить игру] Добавление различных игр для удобного управления.\n    [Сменить игру] Переключение между различными играми для управления.\n    [Редактировать список игр] Изменение файла конфигурации списка добавленных игр.\n    [Открыть каталог игры] Открытие папки с текущим каталогом игры.\n    [Импортировать MOD] Импорт MOD-ресурсов в формате ZIP в библиотеку MOD игры. Также можно перетащить ZIP-архив с MOD в окно программы для импорта.\n    [Экспортировать MOD] Экспорт MOD в виде ZIP-архива.\n    [Открыть каталог MOD] Открытие папки с текущей неустановленной библиотекой MOD.\n    [Установить MOD] Установка MOD из библиотеки MOD в игру с одновременным созданием резервных копий заменяемых файлов игры.\n    [Удалить MOD] Удаление установленных в игре MOD, восстановление оригинальных файлов игры, проверка того, является ли MOD обязательным условием для других MOD, а также совместное удаление MOD, установленных позже, во избежание ошибок.\n    [Удалить файл MOD] Удаление выбранного MOD из библиотеки MOD игры.\n    [Обновить интерфейс] Обновление отображения списка.\n    [Отключить предупреждение о завершении работы Windows] Отключение предупреждения о завершении работы Windows при запуске программы.\n    [Автоудаление пустых папок после удаления] Настройка автоматической очистки пустых папок в каталоге игры после удаления MOD.\n    [Режим установки/удаления] Предоставляет два режима установки/удаления MOD (Связанный режим: если MOD, установленные позже, перезаписали часть файлов данного MOD, эти MOD необходимо удалить в первую очередь; Строгий режим: необходимо удалить все MOD, установленные после данного MOD, чтобы избежать ошибок из-за отсутствия зависимостей от файлов этого MOD).\n    [Режим отображения] Настройка метода переключения между списком и иконками в интерфейсе.\n\n(3) Информация о программе:\n    Первая сборка: 21 ноября 2026 г.\n    Автор: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>Закрыть(&amp;C)</button_Close>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>Текущее предупреждение о завершении работы Windows</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. При управлении MOD с помощью данной программы необходимо убедиться, что соответствующие процессы игры завершены, а файлы ресурсов игры или MOD не открыты и не заняты в фоновом режиме, чтобы избежать ошибок файлов.\n2. Завершение сеанса работы в системе Windows и повторный вход могут решить проблему.\n\nПримечание: Выбор "Да" означает завершение сеанса работы в текущей системе Windows.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>Добавить новую игру</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>Эта игра уже добавлена, добавлять ее повторно не требуется!</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>Установка MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>Не выбран MOD для установки!</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>Структура файлов MOD не найдена, установка не удалась!</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>Удаление MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>В строгом режиме необходимо удалить все MOD, установленные после данного MOD, чтобы избежать ошибок, которые могут возникнуть в более поздних MOD из-за отсутствия зависимостей от файлов этого MOD. Продолжить?\n\nПримечание: Выбор "Отмена" означает, что никакие действия выполнены не будут.</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>В связанном режиме, поскольку MOD, установленные позже, перезаписали часть файлов данного MOD, эти MOD необходимо удалить в первую очередь. Продолжить?\n\nПримечание: Выбор "Отмена" означает, что никакие действия выполнены не будут.</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>Не выбран MOD для удаления</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>Структура файлов MOD не найдена, удаление не удалось!</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>Импорт MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>Успешно импортировано в папку библиотеки MODS!</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>Файл MOD с таким же именем уже установлен, проверьте файлы!\n\nПримечание: Имя ZIP-файла должно совпадать с именем базовой папки внутри архива и не должно совпадать с именем установленного MOD</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>Ошибка импорта MOD!</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>Экспорт MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>Файл MOD успешно экспортирован в указанное место!</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>Не выбран MOD для экспорта!</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>Ошибка экспорта MOD!</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>Удаление MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>Выбранный MOD успешно удален из библиотеки MOD!</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>Не выбран MOD для удаления!</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>Ошибка удаления MOD!</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>Переключение режима установки/удаления</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>Успешное переключение в связанный режим. В связанном режиме при удалении удаляются только те связанные MOD, на которые влияет текущий MOD.</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>Не удалось переключиться в связанный режим. Для смены режима необходимо сначала удалить все MOD, установленные в игре. Пожалуйста, удалите их и повторите попытку!</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>Успешное переключение в строгий режим. В строгом режиме при удалении удаляются все MOD, установленные после данного MOD.</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>Не удалось переключиться в строгий режим. Для смены режима необходимо сначала удалить все MOD, установленные в игре. Пожалуйста, удалите их и повторите попытку!</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>Выход из программы</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>Пожалуйста, убедитесь, что все операции завершены, прежде чем выходить. Вы действительно хотите выйти из приложения?</messageBox_ExitApp>
+</AppLanguage>

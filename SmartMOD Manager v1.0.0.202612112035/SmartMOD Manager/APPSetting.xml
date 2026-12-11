@@ -1,0 +1,9 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<APPSetting>
+  <closeShutdownInfo>不关闭</closeShutdownInfo>
+  <modInstallOption>关联模式</modInstallOption>
+  <deleteEmptyFolder>不清理</deleteEmptyFolder>
+  <styleListView1>列表</styleListView1>
+  <styleListView2>图标</styleListView2>
+  <lastEditGame>此处应为游戏路径</lastEditGame>
+</APPSetting>

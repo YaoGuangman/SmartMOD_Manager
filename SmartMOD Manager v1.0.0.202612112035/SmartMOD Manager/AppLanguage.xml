@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.0.0.202612112035</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>切换游戏 (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>编辑游戏列表 (&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>添加游戏 (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>导入MOD (&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>导出MOD (&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>安装MOD (&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>卸载MOD (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>删除MOD (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>刷新界面 (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>设置 (&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>关于 (&amp;I)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>关闭注销Windows提示</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>卸载后自动删除空文件夹</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>安装/卸载模式</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>关联模式</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>严格模式</toolStripMenuItem_Severe>
+  <toolStripLabel_GameFolder>游戏目录：</toolStripLabel_GameFolder>
+  <toolStripMenuItem_ViewMode>视图显示模式</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>MOD库显示为图标</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>MOD库显示为列表</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>已安装库显示为图标</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>已安装库显示为列表</toolStripMenuItem_DONEList>
+  <!--工具栏2内容-->
+  <toolStripButton_OpenGameFolder>打开游戏目录 (&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>打开MOD目录 (&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>关于</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager v1.0.0 \n游戏MOD文件管理器</label_Title>
+  <richTextBox_Info>（1）、软件介绍：\n    本软件是一款开源免费的离线MOD文件管理器，可以实现多个游戏同时管理，导入ZIP格式MOD到游戏MOD库中、导出ZIP格式的MOD文件。安装和卸载游戏MOD,在安装的MOD同时 备份游戏被替换的文件，卸载时候自动还原原始文件，并自动关联卸载受影响的MOD，开发语言为C#，基于.NETFramework4.5版开发。\n    本软件EXE运行不依赖任何外部文件，需要的文件均在运行时被释放，可以实现轻量化、便携性运行。\n    本软件遵循 [GPL‑3.0（GNU General Public License v3.0）] 开源协议，源代码可在 [ GitHub ] 获取。您可在协议许可范围内自由使用、修改与分发本软件。\n\n（2）、功能介绍：\n    [添加游戏] 可以添加不同的游戏方便管理不同的游戏\n    [切换游戏] 可以切换不同的游戏进行管理\n    [编辑游戏列表] 可以对已添加的游戏列表配置文件进行修改\n    [打开游戏目录] 打开当前游戏目录文件夹\n    [导入MOD] 导入zip格式的的MOD资源到游戏MOD库中。拖动zip格式MOD包到软件中，也可以导入到MOD库\n    [导出MOD] 导出MOD为zip格式压缩包\n    [打开MOD目录] 打开当前未安装的MOD库文件夹\n    [安装MOD] 将MOD库中的MOD安装到游戏中，安装的同时将备份游戏中会被替换的文件\n    [卸载MOD] 将安装到游戏中的MOD卸载掉，卸载的同时将还原游戏原来的文件，并检查MOD是不是其他MOD的前置安装MOD,并将后来安装的MOD一起卸载，以免造成错误\n    [删除MOD] 将游戏MOD库选择的MOD删除\n    [刷新界面] 刷新列表显示\n    [关闭注销Windows提示] 关闭打开软件时提示注销Windows的提示框\n    [卸载后自动删除空文件夹] 设置在卸载MOD后自动清理游戏目录内的空文件夹\n    [安装/卸载模式] 提供了两种安装卸载MOD的模式（关联模式下，你后来安装的一些MOD覆盖了本MOD的部分文件，所以在卸载前，需要先将这些MOD一起卸载；严格模式下，你必须卸载此MOD之后安装的所有MOD，以防止后来安装的MOD因依赖本MOD文件缺失而出错）\n    [视图显示模式] 设置界面列表和图标显示模式的切换方式\n\n（3）、软件介绍：\n    首次编译：2026年11月21日\n    作者：姚广满（Matt.Yao）\n  </richTextBox_Info>
+  <button_Close>关闭(&amp;C)</button_Close>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>注销当前Windows提示</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1、在使用该软件管理MOD的时候，你需要确保已经关闭了相关的游戏进程，并且没有游戏或MOD资源文件被打开、后台占用，以免造成文件错误。\n2、注销后重新登录windows系统后操作可能是个好办法。\n\n注意：如果选择“是”，意味着将注销当前Windows系统。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>添加新游戏</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>你已经添加过该游戏了，不需要重复添加！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>安装MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>未选择任何需要安装的MOD！</messageBox_NoSelectMOD>  
+  <messageBox_SetupMODError>未找到MOD文件树，安装失败！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>卸载MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>严格模式下，你必须卸载此MOD之后安装的所有MOD，以防止后来安装的MOD因依赖本MOD文件缺失而出错，是否继续操作？\n\n注意：如果选择“取消”，意味着什么都不做。</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>关联模式下，因为你后来安装的一些MOD覆盖了本MOD的部分文件，所以在卸载前，需要先将这些MOD卸载，是否继续操作？\n\n注意：如果选择“取消”，意味着什么都不做。</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>未选择任何需要卸载的MOD</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>未找到MOD文件树，卸载失败！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>导入MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>已成功导入到MODS库文件夹！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>已安装了同名的MOD文件，请检查文件！\n\n注意：zip压缩包名应与压缩包内基目录名一致，且不能与已安装的MOD同名</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>导入MOD失败！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>导出MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>已成功导出MOD文件到指定位置！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>未选择任何需要导出的MOD！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>导出MOD失败！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>删除MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>已成功从MOD库中删除选择的MOD文件！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>未选择任何需要删除的MOD！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>删除MOD失败！</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>安装/卸载模式切换</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>更改为关联模式成功，关联模式卸载时仅需卸载受当前MOD影响的关联MOD。</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>更改为关联模式失败，模式切换必须先卸载所有游戏安装的MOD后才可以进行，请卸载后重试！</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>更改为严格模式成功，严格模式卸载时需卸载此MOD之后安装的所有MOD。</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>更改为严格模式失败，模式切换必须先卸载所有游戏安装的MOD后才可以进行，请卸载后重试！</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>退出程序</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>退出前，请确保所有的操作已完成，确定要退出应用程序吗？</messageBox_ExitApp>
+</AppLanguage>
