@@ -1,0 +1,70 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.0.0.202612111025</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>切換遊戲(&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>編輯遊戲清單(&amp;G)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>新增遊戲(&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>匯入MOD(&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>匯出MOD(&amp;E)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>安裝MOD(&amp;S)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>移除MOD(&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>刪除MOD(&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>重新整理畫面(&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>選項(&amp;V)</toolStripDropDownButton_Option>
+  <toolStripButton_About>關於(&amp;I)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>停用Windows登出警告</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>移除後自動刪除空資料夾</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>安裝/移除模式</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>關聯模式</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>嚴格模式</toolStripMenuItem_Severe>
+  <toolStripLabel_GameFolder>遊戲目錄：</toolStripLabel_GameFolder>
+  <toolStripMenuItem_ViewMode>顯示模式</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>以圖示顯示MOD庫</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>以清單顯示MOD庫</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>以圖示顯示已安裝庫</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>以清單顯示已安裝庫</toolStripMenuItem_DONEList>
+  <!--工具栏2内容-->
+  <toolStripButton_OpenGameFolder>開啟遊戲目錄(&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>開啟MOD目錄(&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>關於</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager v1.0.0 \n遊戲MOD檔案管理工具</label_Title>
+  <richTextBox_Info>(1) 軟體介紹：\n    本軟體是一款免費、開源且可離線使用的MOD檔案管理工具，支援同時管理多款遊戲，可將ZIP格式的MOD匯入遊戲的MOD庫，或將MOD匯出為ZIP檔案。支援MOD的安裝與移除功能，安裝時會備份被替換的遊戲檔案，移除時會自動還原原始檔案，並自動移除受影響的關聯MOD。採用C#開發，基於.NET Framework 4.5。\n    EXE執行檔不依賴外部檔案即可運行，執行時會自動解壓縮所需檔案，具備輕量且便於攜帶的特點。\n    本軟體遵循開源授權條款 [GPL‑3.0 (GNU General Public License v3.0)]，原始碼可於 [ GitHub ] 查看。您可在授權範圍內自由使用、修改與散布本軟體。\n\n(2) 功能說明：\n    [新增遊戲] 新增不同遊戲以便於管理。\n    [切換遊戲] 切換至不同遊戲進行管理。\n    [編輯遊戲清單] 修改已新增遊戲清單的設定檔。\n    [開啟遊戲目錄] 開啟目前遊戲的目錄資料夾。\n    [匯入MOD] 將ZIP格式的MOD資源匯入遊戲的MOD庫。將ZIP格式的MOD套件拖曳至軟體視窗，亦可將其匯入MOD庫。\n    [匯出MOD] 將MOD匯出為ZIP壓縮檔。\n    [開啟MOD目錄] 開啟目前未安裝的MOD庫資料夾。\n    [安裝MOD] 將MOD庫中的MOD安裝至遊戲，同時備份將被替換的遊戲檔案。\n    [移除MOD] 移除遊戲中已安裝的MOD，還原遊戲原始檔案，檢查該MOD是否為其他MOD的前置條件，並一併移除後安裝的MOD以避免發生錯誤。\n    [刪除MOD] 從遊戲的MOD庫中刪除選取的MOD。\n    [重新整理畫面] 重新整理清單顯示。\n    [停用Windows登出警告] 開啟軟體時停用Windows登出警告。\n    [移除後自動刪除空資料夾] 設定移除MOD後自動清理遊戲目錄中的空資料夾。\n    [安裝/移除模式] 提供兩種MOD安裝/移除模式（關聯模式：若後安裝的MOD覆蓋了此MOD的部分檔案，則必須先移除這些MOD；嚴格模式：必須移除此MOD之後安裝的所有MOD，以避免因缺少此MOD檔案依賴而產生錯誤）。\n    [顯示模式] 設定介面清單顯示與圖示顯示的切換方式。\n\n(3) 軟體資訊：\n    首次建置：2026年11月21日\n    作者：姚廣滿 (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>關閉(&amp;C)</button_Close>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>目前Windows登出警告</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. 使用本軟體管理MOD時，需確保相關遊戲程序已關閉，且遊戲資源檔案或MOD檔案未在背景被開啟或佔用，以避免檔案發生錯誤。\n2. 在Windows系統登出後重新登入或許能解決此問題。\n\n註：選擇「是」表示登出目前Windows系統。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>新增新遊戲</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>您已新增過此遊戲，無需再次新增！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>安裝MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>未選取要安裝的MOD！</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>找不到MOD檔案結構，安裝失敗！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>移除MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>在嚴格模式下，必須移除此MOD之後安裝的所有MOD，以避免後安裝的MOD因缺少此MOD檔案依賴而產生錯誤。是否繼續？\n\n註：選擇「取消」表示不執行任何操作。</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>在關聯模式下，由於後安裝的MOD覆蓋了此MOD的部分檔案，必須先移除這些MOD才能進行移除操作。是否繼續？\n\n註：選擇「取消」表示不執行任何操作。</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>未選取要移除的MOD</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>找不到MOD檔案結構，移除失敗！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>匯入MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>成功匯入至MODS庫資料夾！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>已安裝同名的MOD檔案，請檢查檔案！\n\n註：ZIP檔案名稱須與壓縮檔內的基本資料夾名稱一致，且不可與已安裝的MOD名稱相同</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>匯入MOD失敗！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>匯出MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>成功將MOD檔案匯出至指定位置！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>未選取要匯出的MOD！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>匯出MOD失敗！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>刪除MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>選取的MOD已成功從MOD庫中刪除！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>未選取要刪除的MOD！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>刪除MOD失敗！</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>安裝/移除模式切換</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>已切換至關聯模式。在關聯模式下，移除時僅需移除受目前MOD影響的關聯MOD。</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>切換至關聯模式失敗。切換模式前必須先移除遊戲中已安裝的所有MOD，請移除後重試！</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>已切換至嚴格模式。在嚴格模式下，移除時必須移除此MOD之後安裝的所有MOD。</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>切換至嚴格模式失敗。切換模式前必須先移除遊戲中已安裝的所有MOD，請移除後重試！</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>結束程式</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>結束前請確認所有操作已完成，您確定要結束應用程式嗎？</messageBox_ExitApp>
+</AppLanguage>
