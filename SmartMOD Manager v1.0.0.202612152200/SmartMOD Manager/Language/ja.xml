@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.0.0.202612152200</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>ゲームを切り替え(&amp;C)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>ゲームリストを編集(&amp;E)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>ゲームを追加(&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>MODをインポート(&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>MODをエクスポート(&amp;X)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>MODをインストール(&amp;N)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>MODをアンインストール(&amp;D)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>MODを削除(&amp;L)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>インターフェースを更新(&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>設定(&amp;J)</toolStripDropDownButton_Option>
+  <toolStripButton_About>バージョン情報(&amp;Q)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>Windowsログオフ時の警告</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>アンインストール後に空のフォルダを自動削除</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>インストール/アンインストールモード</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>「関連モード」に設定</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>「厳格モード」に設定</toolStripMenuItem_Severe>
+  <toolStripMenuItem_LayoutMdi>ウィンドウの配置</toolStripMenuItem_LayoutMdi>
+  <toolStripMenuItem_LayoutH>「水平に並べる」で表示</toolStripMenuItem_LayoutH>
+  <toolStripMenuItem_LayoutV>「垂直に並べる」で表示</toolStripMenuItem_LayoutV>
+  <toolStripMenuItem_LayoutC>「重ねて表示」モードで表示</toolStripMenuItem_LayoutC>
+  <toolStripMenuItem_ViewMode>リストの表示モード</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>未インストールMODリストを「アイコン」で表示</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>未インストールMODリストを「リスト」で表示</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>インストール済みMODリストを「アイコン」で表示</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>インストール済みMODリストを「リスト」で表示</toolStripMenuItem_DONEList>
+  <toolStripMenuItem_Background>メインウィンドウの背景画像</toolStripMenuItem_Background>
+  <toolStripMenuItem_Setbg>ローカル画像を選択</toolStripMenuItem_Setbg>
+  <toolStripMenuItem_Alignbg>画像の配置モードを変更</toolStripMenuItem_Alignbg>
+  <toolStripMenuItem_Clearbg>背景画像をクリア</toolStripMenuItem_Clearbg>
+  <!--工具栏2内容-->
+  <toolStripLabel_GameFolder>ゲームディレクトリ:</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>ゲームディレクトリを開く(&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>MODディレクトリを開く(&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>バージョン情報</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager v1.0.0 \nゲームMODファイルマネージャー</label_Title>
+  <richTextBox_Info>(1) ソフトウェアの概要:\n    本ソフトウェアは、無料かつオープンソースのオフラインMODファイルマネージャーです。複数のゲームを同時に管理でき、ZIP形式のMODをゲームのMODライブラリにインポートしたり、ZIP形式でMODファイルをエクスポートしたりできます。ゲームMODのインストールおよびアンインストール時に、インストール時に置き換えられるゲームファイルのバックアップを実行し、アンインストール時に自動で復元し、影響を受けるMODを連動してアンインストールします。開発言語はC#で、.NET Framework 4.5に基づいています。\n    本ソフトウェアの実行ファイル(EXE)は外部ファイルに依存しません。実行時に必要なファイルが展開されるため、軽量でポータブルな動作が可能です。\n\n    本ソフトウェアは、オープンソースライセンス [GPL-3.0 (GNU General Public License v3.0)] の下で提供されます。ソースコードは [ GitHub ] で入手可能です。ライセンスの条件内で自由に本ソフトウェアを使用、修改、配布することができます。\n\n(2) 機能の概要:\n    [ゲームを追加] 異なるゲームを追加して、管理を容易にします。\n    [ゲームを切り替え] 異なるゲームを切り替えて管理します。\n    [ゲームリストを編集] 追加されたゲームリストの設定ファイルを編集します。\n    [ゲームディレクトリを開く] 現在のゲームディレクトリのフォルダを開きます。\n    [MODをインポート] zip形式のMODリソースをゲームのMODライブラリにインポートします。zip形式のMODパッケージをソフトウェア内にドラッグ＆ドロップすることでも、MODライブラリにインポートできます。\n    [MODをエクスポート] MODをzip形式の圧縮ファイルとしてエクスポートします。\n    [MODディレクトリを開く] 現在未インストールのMODライブラリのフォルダを開きます。\n    [MODをインストール] ライブラリのMODをゲームにインストールし、置き換えられるゲームファイルをバックアップします。\n    [MODをアンインストール] ゲームにインストールされたMODをアンインストールし、元のゲームファイルを復元します。MODが他のMODの前提条件になっているかどうかを確認し、エラーを避けるために後にインストールされたMODを連動してアンインストールします。\n    [MODを削除] ゲームのMODライブラリから選択されたMODを削除します。\n    [インターフェースを更新] リストの表示を更新します。\n    [Windowsログオフ時の警告] ソフトウェア起動時にWindowsセッションのログオフを警告するダイアログを無効にします。\n    [アンインストール後に空のフォルダを自動削除] MODのアンインストール後に、ゲームディレクトリ内の空のフォルダを自動でクリーンアップするように設定します。\n    [インストール/アンインストールモード] MODのインストールとアンインストールに2つのモードを提供します（関連モードでは、後にインストールされた一部のMODがこのMODのファイルの一部を置き換えている場合、まずそれらのMODをアンインストールする必要があります。厳格モードでは、後にインストールされたMODが依存するこのMODのファイルの消失によってエラーが発生するのを防ぐため、このMODの後にインストールされたすべてのMODをアンインストールする必要があります）。\n    [ウィンドウの配置] サブウィンドウの配置を設定し、水平、垂直、重ねて表示の3つのスタイルを提供します。\n    [リストの表示モード] リストの表示モードを設定し、リストとアイコンの2つのスタイルを提供します。\n    [メインウィンドウの背景画像] メインウィンドウの背景画像を設定します。\n    [语言 Language] 異なる言語バージョンを切り替えます。\n\n(3) ソフトウェア情報:\n    初回コンパイル日: 2026年11月21日\n    作者: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>閉じる(&amp;F)</button_Close>
+  <!--MOD窗口-->
+  <listViewMODS>ゲームMODライブラリ (未インストール)</listViewMODS>
+  <listViewDONE>ゲームMODライブラリ (インストール済み)</listViewDONE>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>現在のWindowsセッションのログオフ警告</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. 本ソフトウェアを使用してMODを管理する際は、関連するゲームプロセスを閉じており、バックグラウンドでゲームリソースファイルやMODファイルが開かれていないか使用されていないことを確認してください。これによりファイルエラーを回避できます。\n2. 操作を行う前に、セッションを閉じてWindowsシステムに再ログインすることをお勧めします。\n\n注意: 「はい」を選択すると、現在のWindowsシステムのセッションが閉じられます。</messageBox_Shutdown>
+  <messageBox_AddGameTitle>新しいゲームを追加</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>このゲームはすでに追加されています。再追加の必要はありません！</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>MODをインストール</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>インストールするMODが選択されていません！</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MODファイルツリーが見つかりません。インストールに失敗しました！</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>MODをアンインストール</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>厳格モードでは、後にインストールされたMODが依存するこのMODのファイルの消失によってエラーが発生するのを防ぐため、このMODの後にインストールされたすべてのMODをアンインストールする必要があります。続行しますか？\n\n注意: 「キャンセル」を選択すると、何も操作は実行されません。</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>関連モードでは、後にインストールされた一部のMODがこのMODのファイルの一部を置き換えているため、まずそれらのMODをアンインストールする必要があります。続行しますか？\n\n注意: 「キャンセル」を選択すると、何も操作は実行されません。</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>アンインストールするMODが選択されていません</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MODファイルツリーが見つかりません。アンインストールに失敗しました！</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>MODをインポート</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>MODSライブラリフォルダへのインポートに成功しました！</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>同じ名前のMODファイルがすでにインストールされています。ファイルを確認してください！\n\n注意: zip圧縮ファイルの名前は、圧縮ファイル内の基本ディレクトリ名と一致している必要があり、すでにインストールされているMODと同じ名前にはできません</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MODのインポートに失敗しました！</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>MODをエクスポート</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>指定された場所へのMODファイルのエクスポートに成功しました！</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>エクスポートするMODが選択されていません！</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MODのエクスポートに失敗しました！</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>MODを削除</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>選択されたMODファイルのMODライブラリからの削除に成功しました！</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>削除するMODが選択されていません！</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MODの削除に失敗しました！</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>インストール/アンインストールモードの変更</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>関連モードへの切り替えに成功しました。関連モードでは、アンインストール時に現在のMODによって影響を受ける関連MODをアンインストールするだけで済みます。</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>関連モードへの切り替えに失敗しました！モードの変更は、ゲームにインストールされているすべてのMODをアンインストールした後にのみ実行できます。アンインストールして再試行してください！</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>厳格モードへの切り替えに成功しました。厳格モードでは、アンインストール時にこのMODの後にインストールされたすべてのMODをアンインストールする必要があります。</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>厳格モードへの切り替えに失敗しました！モードの変更は、ゲームにインストールされているすべてのMODをアンインストールした後にのみ実行できます。アンインストールして再試行してください！</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>プログラムを終了</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>終了する前に、すべての操作が完了していることを確認してください。本当にアプリケーションを終了しますか？</messageBox_ExitApp>
+</AppLanguage>
