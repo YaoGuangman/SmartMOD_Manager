@@ -124,7 +124,7 @@ uninstalls affected MODs simultaneously.
 ## 游戏界面：
 ## Game Interface:
 
-![2026-12-16_174547](blob:https://www.markdownassistant.com/72f2721e-09e0-4852-bfd8-2d34ea329f26)
+![2026-12-16_174547](blob:https://img2024.cnblogs.com/blog/133956/202612/133956-20261216175012666-259926287.png)
 
 Github：
 [https://github.com/YaoGuangman/SmartMOD_Manager](https://)
