@@ -1,70 +1,134 @@
-## SmartMOD Manager 游戏MOD文件管理器
+## 软件介绍：
 
-1. 本软件是一款开源免费的离线MOD文件管理器，可以实现多个游戏同时管理，导入ZIP格式MOD到游戏MOD库中、导出ZIP格式的MOD文件。安装和卸载游戏MOD,在安装的MOD同时 备份游戏被替换的文件，卸载时候自动还原原始文件，并自动关联卸载受影响的MOD，开发语言为C#，基于.NETFramework4.5版开发。
+###### 本软件是一款开源免费的离线MOD文件管理器，可以实现多个游戏同时管理，导入ZIP格式MOD到游戏MOD库中、导出ZIP格式的MOD文件。安装和卸载游戏MOD,在安装的MOD同
 
-2. 本软件EXE运行不依赖任何外部文件，需要的文件均在运行时被释放，可以实现轻量化、便携性运行。
+时 备份游戏被替换的文件，卸载时候自动还原原始文件，并自动关联卸载受影响的MOD，开发语言为C#，基于.NETFramework4.5版开发。
 
-3. 本软件遵循 [GPL‑3.0（GNU General Public License v3.0）] 开源协议，源代码可在 [ GitHub ] 获取。您可在协议许可范围内自由使用、修改与分发本软件。
+###### 本软件EXE运行不依赖任何外部文件，需要的文件均在运行时被释放，可以实现轻量化、便携性运行。
+
+###### 本软件遵循 [GPL‑3.0（GNU General Public License v3.0）] 开源协议，源代码可在 [ GitHub ] 获取。您可在协议许可范围内自由使用、修改与分发本软件。
 
 ## 功能介绍：
 
-1. [添加游戏] 可以添加不同的游戏方便管理不同的游戏
-2. [切换游戏] 可以切换不同的游戏进行管理
-3. [编辑游戏列表] 可以对已添加的游戏列表配置文件进行修改
-4. [打开游戏目录] 打开当前游戏目录文件夹
-5. [导入MOD] 导入zip格式的的MOD资源到游戏MOD库中。拖动zip格式MOD包到软件中，也可以导入到MOD库
-6. [导出MOD] 导出MOD为zip格式压缩包
-7. [打开MOD目录] 打开当前未安装的MOD库文件夹
-8. [安装MOD] 将MOD库中的MOD安装到游戏中，安装的同时将备份游戏中会被替换的文件
-9. [卸载MOD] 将安装到游戏中的MOD卸载掉，卸载的同时将还原游戏原来的文件，并检查MOD是不是其他MOD的前置安装MOD,并将后来安装的MOD一起卸载，以免造成错误
-10. [删除MOD] 将游戏MOD库选择的MOD删除
-11. [刷新界面] 刷新列表显示
-12. [显示模式] 切换当前软件显示模式、语言类别
+[添加游戏] 可以添加不同的游戏方便管理不同的游戏
+[切换游戏] 可以切换不同的游戏进行管理
+[编辑游戏列表] 可以对已添加的游戏列表配置文件进行修改
+[打开游戏目录] 打开当前游戏目录文件夹
+[导入MOD] 导入zip格式的的MOD资源到游戏MOD库中。拖动zip格式MOD包到软件中，也可以导入到MOD库
+[导出MOD] 导出MOD为zip格式压缩包
+[打开MOD目录] 打开当前未安装的MOD库文件夹
+[安装MOD] 将MOD库中的MOD安装到游戏中，安装的同时将备份游戏中会被替换的文件
+[卸载MOD] 将安装到游戏中的MOD卸载掉，卸载的同时将还原游戏原来的文件，并检查MOD是不是其他MOD的前置安装MOD,并将后来安装的MOD一起卸载，以免造成错误
+[删除MOD] 将游戏MOD库选择的MOD删除
+[刷新界面] 刷新列表显示
+[关闭注销Windows提示] 关闭打开软件时提示注销Windows的提示框
+[卸载后自动删除空文件夹] 设置在卸载MOD后自动清理游戏目录内的空文件夹
+[安装/卸载模式] 提供了两种安装卸载MOD的模式（关联模式下，你后来安装的一些MOD覆盖了本MOD的部分文件，所以在卸载前，需要先将这些MOD一起卸载；严格模式下，你必须
+
+卸载此MOD之后安装的所有MOD，以防止后来安装的MOD因依赖本MOD文件缺失而出错）
+[窗口排列方式] 设置子窗口排列方式，提供了水平、垂直、堆叠三种样式
+[列表显示模式] 设置列表显示模式，提供了列表和图标两种样式
+[主窗口背景图片] 设置主窗口的背景图片
+[语言 Language] 切换不同的语言版本
 
 ## 特色功能：
 
-1. 同时管理不同的游戏。
-2. 拖动zip格式MOD包到软件中，添加到MOD库。
-3. 备份还原功能：在安装的同时备份游戏原文件，在卸载的同时还原游戏原文件，卸载的同时卸载受影响的MOD。
+同时管理不同的游戏。
+拖动zip格式MOD包到软件中，添加到MOD库。
+备份还原功能：在安装的同时备份游戏原文件，在卸载的同时还原游戏原文件，卸载的同时卸载受影响的MOD。
 
-## 软件介绍：
+## Software Introduction:
 
-1. 首次编译：2026年11月21日
-2. 作者：姚广满（Matt.Yao）
 
-# SmartMOD Manager – Game MOD File Manager
+This software is an open-source and free offline MOD file manager that enables the simultaneous management of multiple games. It allows you to import 
 
-This is an open-source, free and offline MOD file manager. It can manage multiple games at once, import ZIP-formatted MODs into the game MOD library, and export MOD files as ZIP packages. It supports installing and uninstalling game MODs. When installing a MOD, the game files that will be replaced are backed up. During uninstallation, the original files are automatically restored, and any affected dependent MODs are automatically uninstalled as well. It is developed in C# and built on .NET Framework 4.5.
+ZIP-format MODs into the game's MOD library and export MODs as ZIP files. When installing and uninstalling game MODs, it backs up the replaced game 
 
-The software runs as a standalone EXE with no dependencies on external files. Required resources are extracted at runtime for lightweight, portable use.
+files during installation, automatically restores the original files during uninstallation, and automatically uninstalls any associated MODs that 
 
-It is licensed under ​**GPL‑3.0 (GNU General Public License v3.0)**​. The source code is available on GitHub. You may freely use, modify and distribute this software within the terms of the license.
+would be affected. It is developed in C# based on the .NET Framework 4.5.
 
-## Features
 
-1. ​**Add Game**​: Add different games for separate management.
-2. ​**Switch Game**​: Switch between games for MOD management.
-3. ​**Edit Game List**​: Modify the configuration file for the saved game list.
-4. ​**Open Game Directory**​: Open the folder of the current game.
-5. ​**Import MOD**​: Import ZIP MOD assets into the MOD library. You can also drag and drop ZIP MOD packages onto the program to import them.
-6. ​**Export MOD**​: Export a MOD as a ZIP archive.
-7. ​**Open MOD Directory**​: Open the folder storing uninstalled MODs.
-8. ​**Install MOD**​: Install a MOD from the library to the game, while backing up files that will be overwritten.
-9. ​**Uninstall MOD**​: Uninstall an active MOD and restore the original game files. It checks if the MOD is a prerequisite for other installed MODs and uninstalls subsequent affected MODs together to avoid errors.
-10. ​**Delete MOD**​: Remove the selected MOD from the game MOD library.
-11. ​**Refresh Interface**​: Refresh the list view.
-12. ​**Display Mode**​: Switch the program’s display style and language.
+The software's EXE file runs without relying on any external files; all necessary files are extracted at runtime, enabling lightweight and portable 
 
-## Highlights
+operation.
 
-1. Manage multiple games in one application.
-2. Drag-and-drop support for ZIP MOD packages to add to the library.
-3. Backup & restore: Original game files are backed up on installation and restored on uninstallation; affected dependent MODs are automatically removed during uninstallation.
 
-## Software Details
+This software is licensed under the <GPL-3.0 (GNU General Public License v3.0)> open-source license. The source code is available on <GitHub>. You 
 
-First compiled: November 21, 2026 
-Author: Yao Guangman (Matt.Yao)
+are free to use, modify, and distribute this software within the scope of the license.
+
+
+## Feature Introduction:
+
+
+[Add Game] Add different games for convenient management.
+
+[Switch Game] Switch between different games for management.
+
+[Edit Game List] Modify the configuration file of the added game list.
+
+[Open Game Directory] Open the current game's directory folder.
+
+[Import MOD] Import ZIP-format MOD resources into the game's MOD library. You can also drag and drop ZIP-format MOD packages into the software to add 
+
+them to the library.
+
+[Export MOD] Export a MOD as a ZIP compressed file.
+
+[Open MOD Directory] Open the folder for the currently uninstalled MOD library.
+
+[Install MOD] Install a MOD from the library into the game, while simultaneously backing up the game files that will be replaced.
+
+[Uninstall MOD] Uninstall a MOD from the game, restore the original game files, check if the MOD is a prerequisite for other installed MODs, and 
+
+uninstall those subsequently installed MODs together to prevent errors.
+
+[Delete MOD] Delete the selected MOD from the game's MOD library.
+
+[Refresh Interface] Refresh the list display.
+
+[Disable Windows Logoff Prompt] Disable the prompt to log off Windows when opening the software.
+
+[Auto-Delete Empty Folders After Uninstall] Configure the software to automatically clean up empty folders within the game directory after 
+
+uninstalling a MOD.
+
+[Install/Uninstall Mode] Provides two modes for installation and uninstallation (In Associated Mode, if subsequently installed MODs have overwritten 
+
+some files of the current MOD, these MODs must be uninstalled together before uninstalling the current one; in Strict Mode, you must uninstall all 
+
+MODs installed after the current one to prevent errors caused by missing dependencies on this MOD's files).
+
+[Window Arrangement] Set the arrangement style of child windows, providing horizontal, vertical, and cascaded styles.
+
+[List Display Mode] Set the list display mode, providing list and icon styles.
+
+[Main Window Background Image] Set the background image for the main window.
+
+[Language] Switch between different language versions.
+
+
+## Key Features:
+
+
+Simultaneous management of multiple games.
+
+Drag and drop ZIP-format MOD packages into the software to add them to the MOD library.
+
+Backup and restore functionality: backs up original game files during installation, restores original game files during uninstallation, and 
+
+uninstalls affected MODs simultaneously.
+
 
 ## 游戏界面：
-![图片](https://img2024.cnblogs.com/blog/133956/202612/133956-20261206161658312-586494850.png "title")
+## Game Interface:
+
+![2026-12-16_174547](blob:https://www.markdownassistant.com/72f2721e-09e0-4852-bfd8-2d34ea329f26)
+
+Github：
+[https://github.com/YaoGuangman/SmartMOD_Manager](https://)
+
+百度网盘（Release）
+[https://pan.baidu.com/s/1uYJPK9Y-FQI0bRa28Xp9bg?pwd=2026 ](https://‸)
+
