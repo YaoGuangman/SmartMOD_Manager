@@ -98,8 +98,12 @@ Backup and restore functionality: backs up original game files during installati
 ## 游戏界面：
 ## Game Interface:
 
-![2026-12-16_174547](https://img2024.cnblogs.com/blog/133956/202612/133956-20261216175012666-259926287.png)
-
+![2026-12-16_174547](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211622104-1997196349.png)
+![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211630125-1904175266.png)
+![3](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211637736-154090795.png)
+![4](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211651920-857272842.png)
+![5](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211701160-1266087192.png)
+![6](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211718636-1073535441.png)
 Github：
 [https://github.com/YaoGuangman/SmartMOD_Manager](https://)
 
