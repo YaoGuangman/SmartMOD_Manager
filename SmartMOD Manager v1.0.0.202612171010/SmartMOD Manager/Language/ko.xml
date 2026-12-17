@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.0.0.202612171010</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>게임 전환(&amp;C)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>게임 목록 편집(&amp;E)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>게임 추가(&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>MOD 가져오기(&amp;I)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>MOD 내보내기(&amp;X)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>MOD 설치(&amp;N)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>MOD 제거(&amp;D)</toolStripButton_UninstallMOD>
+  <toolStripButton_DeleteMOD>MOD 삭제(&amp;L)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>인터페이스 새로 고침(&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>설정(&amp;J)</toolStripDropDownButton_Option>
+  <toolStripButton_About>정보(&amp;Q)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>Windows 로그아웃 시 경고</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>제거 후 빈 폴더 자동 삭제</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>설치/제거 모드</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>'연관 모드'로 설정</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>'엄격 모드'로 설정</toolStripMenuItem_Severe>
+  <toolStripMenuItem_LayoutMdi>창 배열</toolStripMenuItem_LayoutMdi>
+  <toolStripMenuItem_LayoutH>'수평으로 배열'로 표시</toolStripMenuItem_LayoutH>
+  <toolStripMenuItem_LayoutV>'수직으로 배열'로 표시</toolStripMenuItem_LayoutV>
+  <toolStripMenuItem_LayoutC>'겹쳐서 표시' 모드로 표시</toolStripMenuItem_LayoutC>
+  <toolStripMenuItem_ViewMode>목록 표시 모드</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>설치되지 않은 MOD 목록을 '아이콘'으로 표시</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>설치되지 않은 MOD 목록을 '목록'으로 표시</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>설치된 MOD 목록을 '아이콘'으로 표시</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>설치된 MOD 목록을 '목록'으로 표시</toolStripMenuItem_DONEList>
+  <toolStripMenuItem_Background>메인 창 배경 이미지</toolStripMenuItem_Background>
+  <toolStripMenuItem_Setbg>로컬 이미지 선택</toolStripMenuItem_Setbg>
+  <toolStripMenuItem_Alignbg>이미지 정렬 모드 변경</toolStripMenuItem_Alignbg>
+  <toolStripMenuItem_Clearbg>배경 이미지 지우기</toolStripMenuItem_Clearbg>
+  <!--工具栏2内容-->
+  <toolStripLabel_GameFolder>게임 디렉터리:</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>게임 디렉터리 열기(&amp;O)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>MOD 디렉터리 열기(&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>정보</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager v1.0.0 \n게임 MOD 파일 관리자</label_Title>
+  <richTextBox_Info>(1) 소프트웨어 개요:\n    본 소프트웨어는 무료이고 오픈 소스인 오프라인 MOD 파일 관리자입니다. 여러 게임을 동시에 관리할 수 있으며, ZIP 형식의 MOD를 게임의 MOD 라이브러리로 가져오거나 ZIP 형식의 MOD 파일로 내보낼 수 있습니다. 게임 MOD를 설치 및 제거할 때 설치 중에 대체될 게임 파일의 백업을 실행하고, 제거 시 자동으로 복원하며, 영향을 받는 MOD를 연동하여 제거합니다. 개발 언어는 C#이며, .NET Framework 4.5를 기반으로 합니다.\n    본 소프트웨어의 실행 파일(EXE)은 외부 파일에 의존하지 않습니다. 실행 시 필요한 파일이 압축 해제되므로 가볍고 휴대성 있는 실행이 가능합니다.\n\n    본 소프트웨어는 오픈 소스 라이선스 [GPL-3.0 (GNU General Public License v3.0)] 의 조건에 따라 제공됩니다. 소스 코드는 [ GitHub ] 에서 확인할 수 있습니다. 라이선스 조건 내에서 본 소프트웨어를 자유롭게 사용, 수정 및 배포할 수 있습니다.\n\n(2) 기능 개요:\n    [게임 추가] 서로 다른 게임을 추가하여 관리를 용이하게 합니다.\n    [게임 전환] 서로 다른 게임을 전환하여 관리합니다.\n    [게임 목록 편집] 추가된 게임 목록의 구성 파일을 편집합니다.\n    [게임 디렉터리 열기] 현재 게임 디렉터리의 폴더를 엽니다.\n    [MOD 가져오기] zip 형식의 MOD 리소스를 게임의 MOD 라이브러리로 가져옵니다. zip 형식의 MOD 패키지를 소프트웨어 내부로 드래그 앤 드롭하여 MOD 라이브러리로 가져올 수도 있습니다.\n    [MOD 내보내기] MOD를 zip 형식의 압축 파일로 내보냅니다.\n    [MOD 디렉터리 열기] 현재 설치되지 않은 MOD 라이브러리의 폴더를 엽니다.\n    [MOD 설치] 라이브러리의 MOD를 게임에 설치하고 대체될 게임 파일을 백업합니다.\n    [MOD 제거] 게임에 설치된 MOD를 제거하고 원본 게임 파일을 복원합니다. MOD가 다른 MOD의 전제 조건인지 여부를 확인하고, 오류를 방지하기 위해 나중에 설치된 MOD를 연동하여 제거합니다.\n    [MOD 삭제] 게임의 MOD 라이브러리에서 선택된 MOD를 삭제합니다.\n    [인터페이스 새로 고침] 목록 표시를 새로 고칩니다.\n    [Windows 로그아웃 시 경고] 소프트웨어 실행 시 Windows 세션 로그아웃을 경고하는 대화 상자를 비활성화합니다.\n    [제거 후 빈 폴더 자동 삭제] MOD 제거 후 게임 디렉터리 내의 빈 폴더를 자동으로 정리하도록 설정합니다.\n    [설치/제거 모드] MOD 설치 및 제거에 두 가지 모드를 제공합니다(연관 모드에서는 나중에 설치된 일부 MOD가 이 MOD의 파일 일부를 대체한 경우, 먼저 해당 MOD를 제거해야 합니다. 엄격 모드에서는 나중에 설치된 MOD가 의존하는 이 MOD의 파일 소실로 인한 오류를 방지하기 위해 이 MOD 후에 설치된 모든 MOD를 제거해야 합니다).\n    [창 배열] 하위 창의 배열을 설정하며, 수평, 수직, 겹쳐서 표시의 3가지 스타일을 제공합니다.\n    [목록 표시 모드] 목록의 표시 모드를 설정하며, 목록과 아이콘의 2가지 스타일을 제공합니다.\n    [메인 창 배경 이미지] 메인 창의 배경 이미지를 설정합니다.\n    [语言 Language] 서로 다른 언어 버전으로 전환합니다.\n\n(3) 소프트웨어 정보:\n    최초 컴파일일: 2026년 11월 21일\n    제작자: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>닫기(&amp;F)</button_Close>
+  <!--MOD窗口-->
+  <listViewMODS>게임 MOD 라이브러리 (설치되지 않음)</listViewMODS>
+  <listViewDONE>게임 MOD 라이브러리 (설치됨)</listViewDONE>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>현재 Windows 세션 로그아웃 경고</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. 본 소프트웨어를 사용하여 MOD를 관리할 때는 관련 게임 프로세스를 닫았는지, 백그라운드에서 게임 리소스 파일이나 MOD 파일이 열려 있거나 사용 중이지 않은지 확인하십시오. 이렇게 하면 파일 오류를 방지할 수 있습니다.\n2. 작업을 수행하기 전에 세션을 닫고 Windows 시스템에 다시 로그인하는 것이 좋은 해결책이 될 수 있습니다.\n\n참고: '예'를 선택하면 현재 Windows 시스템의 세션이 닫힙니다.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>새 게임 추가</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>이 게임은 이미 추가되었습니다. 다시 추가할 필요가 없습니다!</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>MOD 설치</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>설치할 MOD가 선택되지 않았습니다!</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MOD 파일 트리를 찾을 수 없습니다. 설치에 실패했습니다!</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>MOD 제거</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>엄격 모드에서는 나중에 설치된 MOD가 의존하는 이 MOD의 파일 소실로 인한 오류를 방지하기 위해 이 MOD 후에 설치된 모든 MOD를 제거해야 합니다. 계속하시겠습니까?\n\n참고: '취소'를 선택하면 아무 작업도 실행되지 않습니다.</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>연관 모드에서는 나중에 설치된 일부 MOD가 이 MOD의 파일 일부를 대체했으므로, 먼저 해당 MOD를 제거해야 합니다. 계속하시겠습니까?\n\n참고: '취소'를 선택하면 아무 작업도 실행되지 않습니다.</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>제거할 MOD가 선택되지 않았습니다</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MOD 파일 트리를 찾을 수 없습니다. 제거에 실패했습니다!</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>MOD 가져오기</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>MODS 라이브러리 폴더로 가져오기에 성공했습니다!</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>이름이 같은 MOD 파일이 이미 설치되어 있습니다. 파일을 확인하십시오!\n\n참고: zip 압축 파일의 이름은 압축 파일 내의 기본 디렉터리 이름과 일치해야 하며, 이미 설치된 MOD와 같은 이름일 수 없습니다</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>MOD 가져오기에 실패했습니다!</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>MOD 내보내기</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>지정된 위치로 MOD 파일 내보내기에 성공했습니다!</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>내보낼 MOD가 선택되지 않았습니다!</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>MOD 내보내기에 실패했습니다!</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>MOD 삭제</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>선택된 MOD 파일을 MOD 라이브러리에서 삭제하는 데 성공했습니다!</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>삭제할 MOD가 선택되지 않았습니다!</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>MOD 삭제에 실패했습니다!</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>설치/제거 모드 변경</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>연관 모드로 전환에 성공했습니다. 연관 모드에서는 제거 시 현재 MOD에 의해 영향을 받는 연관 MOD만 제거하면 됩니다.</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>연관 모드로 전환에 실패했습니다! 모드 변경은 게임에 설치된 모든 MOD를 제거한 후에만 수행할 수 있습니다. 제거한 후 다시 시도하십시오!</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>엄격 모드로 전환에 성공했습니다. 엄격 모드에서는 제거 시 이 MOD 후에 설치된 모든 MOD를 제거해야 합니다.</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>엄격 모드로 전환에 실패했습니다! 모드 변경은 게임에 설치된 모든 MOD를 제거한 후에만 수행할 수 있습니다. 제거한 후 다시 시도하십시오!</messageBox_SevereInstallOptionError>
+  <messageBox_ExitAppTitle>프로그램 종료</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>종료하기 전에 모든 작업이 완료되었는지 확인하십시오. 정말로 응용 프로그램을 종료하시겠습니까?</messageBox_ExitApp>
+</AppLanguage>
