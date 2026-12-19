@@ -99,14 +99,15 @@ Backup and restore functionality: backs up original game files during installati
 ## Game Interface:
 
 ![2026-12-16_174547](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211622104-1997196349.png)
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211630125-1904175266.png)
-![3](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211637736-154090795.png)
-![4](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211651920-857272842.png)
-![5](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211701160-1266087192.png)
-![6](https://img2024.cnblogs.com/blog/133956/202612/133956-20261217211718636-1073535441.png)
-Github：
+![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174150542-1898173289.png)
+![3](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174156259-1630281702.png)
+![4](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174203616-1245226610.png)
+![5](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174211037-835849624.png)
+![6](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174218963-1661417115.png)
+
+## Github：
 [https://github.com/YaoGuangman/SmartMOD_Manager](https://)
 
-百度网盘（Release）
+## 百度网盘（Release）
 [https://pan.baidu.com/s/1uYJPK9Y-FQI0bRa28Xp9bg?pwd=2026 ](https://‸)
 
