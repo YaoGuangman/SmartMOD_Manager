@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.26.12212100</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>Alternar jogo (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>Editar lista de jogos (&amp;E)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>Adicionar jogo (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>Importar MOD (&amp;O)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>Exportar MOD (&amp;Z)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>Instalar MOD (&amp;I)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>Desinstalar MOD (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_UnistallAll>Desinstalar todos os MODs (&amp;C)</toolStripButton_UnistallAll>
+  <toolStripButton_MODInfo>Ver informações do MOD (&amp;V)</toolStripButton_MODInfo>
+  <toolStripButton_DeleteMOD>Excluir MOD (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>Atualizar interface (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>Configurações (&amp;S)</toolStripDropDownButton_Option>
+  <toolStripButton_log>Ver registro (&amp;L)</toolStripButton_log>
+  <toolStripButton_About>Sobre (&amp;H)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>Desativar aviso de encerramento do Windows</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>Excluir pastas vazias automaticamente após desinstalar</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>Modo de instalação/desinstalação</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>Definir como "Modo de associação"</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>Definir como "Modo rígido"</toolStripMenuItem_Severe>
+  <toolStripMenuItem_LayoutMdi>Disposição das janelas</toolStripMenuItem_LayoutMdi>
+  <toolStripMenuItem_LayoutH>Exibir como "Lado a lado horizontal"</toolStripMenuItem_LayoutH>
+  <toolStripMenuItem_LayoutV>Exibir como "Lado a lado vertical"</toolStripMenuItem_LayoutV>
+  <toolStripMenuItem_LayoutC>Exibir como "Modo empilhado"</toolStripMenuItem_LayoutC>
+  <toolStripMenuItem_ViewMode>Modo de exibição da lista</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>Lista de MODs não instalados exibida como "Ícones"</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>Lista de MODs não instalados exibida como "Lista"</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>Lista de MODs instalados exibida como "Ícones"</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>Lista de MODs instalados exibida como "Lista"</toolStripMenuItem_DONEList>
+  <toolStripMenuItem_Background>Imagem de fundo da janela principal</toolStripMenuItem_Background>
+  <toolStripMenuItem_Setbg>Selecionar imagem local</toolStripMenuItem_Setbg>
+  <toolStripMenuItem_Alignbg>Alternar modo de alinhamento da imagem</toolStripMenuItem_Alignbg>
+  <toolStripMenuItem_Clearbg>Limpar imagem de fundo</toolStripMenuItem_Clearbg>
+  <toolStripMenuItem_DeleteGameList>Limpar arquivo da lista de jogos "GAMEList.ini"</toolStripMenuItem_DeleteGameList>
+  <toolStripMenuItem_DeleteFileList>Reconstruir árvore de arquivos MOD "MODFileList.ini"</toolStripMenuItem_DeleteFileList>
+  <toolStripMenuItem_DeleteLog>Limpar arquivo de registro do jogo "Log.txt"</toolStripMenuItem_DeleteLog>
+  <!--工具栏2内容-->
+  <toolStripLabel_GameFolder>Diretório do jogo:</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>Abrir diretório do jogo (&amp;G)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>Abrir diretório de MODs (&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>Sobre</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager\nGerenciador de arquivos MOD offline para jogos</label_Title>
+  <richTextBox_Info>(1) Apresentação do software:\n    Este software é um gerenciador de arquivos MOD offline, gratuito e de código aberto. Ele permite gerenciar vários jogos simultaneamente, importar MODs no formato ZIP para a biblioteca de MODs do jogo e exportar arquivos MOD no formato ZIP. Instala e desinstala MODs de jogos, fazendo backup dos arquivos do jogo substituídos durante a instalação e restaurando automaticamente os arquivos originais durante a desinstalação, além de desinstalar automaticamente os MODs associados afetados. A linguagem de desenvolvimento é C#, baseado no .NET Framework 4.5.\n    O EXE deste software roda sem depender de nenhum arquivo externo; os arquivos necessários são extraídos em tempo de execução, permitindo uma operação leve e portátil.\n    Este software segue a licença de código aberto [GPL-3.0 (GNU General Public License v3.0)]. O código-fonte pode ser obtido em [ GitHub ]. Você pode usar, modificar e distribuir livremente este software dentro do escopo da licença.\n\n(2) Apresentação das funções:\n    [Adicionar jogo] Permite adicionar diferentes jogos para gerenciar comodamente diferentes jogos.\n    [Alternar jogo] Permite alternar entre diferentes jogos para gerenciamento.\n    [Editar lista de jogos] Permite modificar o arquivo de configuração da lista de jogos já adicionados.\n    [Abrir diretório do jogo] Abre a pasta do diretório do jogo atual.\n    [Importar MOD] Importa recursos de MOD no formato zip para a biblioteca de MODs do jogo. Arrastar um pacote de MOD no formato zip para o software também pode importá-lo para a biblioteca de MODs.\n    [Exportar MOD] Exporta o MOD como um pacote compactado no formato zip.\n    [Abrir diretório de MODs] Abre a pasta atual da biblioteca de MODs não instalados.\n    [Instalar MOD] Instala os MODs da biblioteca no jogo, fazendo backup dos arquivos do jogo que serão substituídos durante a instalação.\n    [Desinstalar MOD] Desinstala os MODs instalados no jogo, restaurando os arquivos originais do jogo durante a desinstalação. Também verifica se o MOD é um MOD pré-requisito para outros MODs e desinstala em conjunto os MODs instalados posteriormente para evitar erros.\n    [Desinstalar todos os MODs] Desinstala todos os MODs instalados no jogo em ordem cronológica inversa, restaurando os arquivos originais do jogo durante a desinstalação.\n    [Ver informações do MOD] Exibe a imagem e a descrição em texto do MOD selecionado.\n    [Excluir MOD] Exclui o MOD selecionado na biblioteca de MODs do jogo.\n    [Atualizar interface] Atualiza a exibição da lista.\n    [Ver registro] Exibe o registro do status de alteração dos arquivos no diretório do jogo.\n    [Desativar aviso de encerramento do Windows] Fecha a caixa de aviso que sugere encerrar a sessão do Windows ao abrir o software.\n    [Excluir pastas vazias automaticamente após desinstalar] Configura a limpeza automática de pastas vazias no diretório do jogo após a desinstalação de MODs.\n    [Modo de instalação/desinstalação] Fornece dois modos para instalar e desinstalar MODs (No modo de associação, como alguns MODs instalados posteriormente sobrescreveram parte dos arquivos deste MOD, é necessário desinstalar esses MODs em conjunto antes de desinstalá-lo; No modo rígido, você deve desinstalar todos os MODs instalados após este MOD para evitar que os MODs instalados posteriormente gerem erros devido à falta de dependência dos arquivos deste MOD).\n    [Disposição das janelas] Configura o modo de disposição das sub-janelas, fornecendo três estilos: horizontal, vertical e empilhado.\n    [Modo de exibição da lista] Configura o modo de exibição da lista, fornecendo dois estilos: lista e ícones.\n    [Imagem de fundo da janela principal] Configura a imagem de fundo da janela principal.\n    [Limpar arquivo da lista de jogos "GAMEList.ini"] Limpa o arquivo que registra a lista de jogos.\n    [Reconstruir árvore de arquivos MOD "MODFileList.ini"] Limpa e gera novamente o arquivo de árvore que identifica todos os arquivos dentro dos MODs.\n    [Limpar arquivo de registro do jogo "Log.txt"] Limpa o arquivo de registro que registra o status de alteração dos arquivos.\n    [Idioma Language] Alterna entre diferentes versões de idioma.\n\n(3) Apresentação do software:\n    Primeira compilação: 21 de novembro de 2026\n    Autor: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>Fechar(&amp;C)</button_Close>
+  <!--MOD窗口-->
+  <listViewMODS>Biblioteca de MODs do jogo (Não instalado)</listViewMODS>
+  <listViewDONE>Biblioteca de MODs do jogo (Instalado)</listViewDONE>
+  <!--MOD信息窗口-->
+  <Information>Informações descritivas</Information>
+  <richTextBox_TXTInfo>Descrição:\n    Ao executar este software, uma pasta "SMM_DATABASE" será gerada no diretório do jogo. Dentro desta pasta, há uma pasta "MODS" usada para armazenar os MODs importados não instalados e uma pasta "DONE" usada para salvar os MODs instalados; a pasta "DONE" é usada para fazer backup dos arquivos do jogo substituídos. Por favor, não altere arbitrariamente o conteúdo das pastas "DONE" e "DONE".\n    Cada MOD deve existir em uma pasta independente (Nota: os pacotes no formato ZIP importados/exportados também devem ter um diretório principal). Após a instalação, os arquivos neste diretório serão copiados para o diretório principal do jogo.\n    Em cada diretório de MOD, você pode colocar uma pasta "SMM_MANUAL", que armazena imagens no formato "jpg" e descrições no formato "txt" para explicar o MOD.\n    Além disso, a execução do software gerará alguns arquivos, como os arquivos "xml" na pasta "Language" que são pacotes de idioma, "AppLanguage.xml" que é o pacote de idioma atualmente em uso, "APPSetting.xml" que é o arquivo de configurações do software, "GAMEList.ini" que é o arquivo da lista de jogos, "MODFileList.ini" que registra as informações da lista de arquivos dentro dos MODs, "RelationMODList.ini" que registra as informações dos MODs associados e "Log.txt" que é o arquivo de registro de instalação.\n  </richTextBox_TXTInfo>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>Aviso de encerramento da sessão do Windows</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1, Ao usar este software para gerenciar MODs, você precisa garantir que os processos do jogo relacionados já tenham sido encerrados e que nenhum arquivo de recurso do jogo ou de MOD esteja aberto ou ocupado em segundo plano, para evitar erros de arquivos.\n2, Encerrar a sessão e fazer login novamente no sistema Windows antes de operar pode ser uma boa ideia.\n\nNota: Selecionar "Sim" significa que você encerrará a sessão do sistema Windows atual.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>Adicionar novo jogo</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>Você já adicionou este jogo, não é necessário adicioná-lo novamente!</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>Instalar MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>Nenhum MOD selecionado para instalação!</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>Árvore de arquivos MOD não encontrada, falha na instalação!</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>Desinstalar MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>No modo rígido, você deve desinstalar todos os MODs instalados após este MOD para evitar que os MODs instalados posteriormente gerem erros devido à falta de dependência dos arquivos deste MOD. Deseja continuar?\n\nNota: Selecionar "Cancelar" significa que nada será feito.</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>No modo de associação, como alguns MODs que você instalou posteriormente sobrescreveram parte dos arquivos deste MOD, é necessário desinstalar esses MODs antes de desinstalá-lo. Deseja continuar?\n\nNota: Selecionar "Cancelar" significa que nada será feito.</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>Nenhum MOD selecionado para desinstalação</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>Árvore de arquivos MOD não encontrada, falha na desinstalação!</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>Importar MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>Importado com sucesso para a pasta da biblioteca MODS!</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>Um arquivo MOD com o mesmo nome já está instalado, por favor, verifique os arquivos!\n\nNota: O nome do arquivo compactado zip deve corresponder ao nome do diretório base dentro do pacote e não pode ser o mesmo de um MOD instalado</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>Falha ao importar MOD!</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>Exportar MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>Arquivo MOD exportado com sucesso para o local especificado!</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>Nenhum MOD selecionado para exportação!</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>Falha ao exportar MOD!</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>Excluir MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>Arquivo MOD selecionado excluído com sucesso da biblioteca de MODs!</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>Nenhum MOD selecionado para exclusão!</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>Falha ao excluir MOD!</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>Alternar modo de instalação/desinstalação</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>Alterado com sucesso para o modo de associação. No modo de associação, ao desinstalar, basta desinstalar os MODs associados afetados pelo MOD atual.</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>Falha ao alterar para o modo de associação. A troca de modo só pode ser realizada após desinstalar todos os MODs instalados no jogo. Por favor, desinstale-os e tente novamente!</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>Alterado com sucesso para o modo rígido. No modo rígido, ao desinstalar, é necessário desinstalar todos os MODs instalados após este MOD.</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>Falha ao alterar para o modo rígido. A troca de modo só pode ser realizada após desinstalar todos os MODs instalados no jogo. Por favor, desinstale-os e tente novamente!</messageBox_SevereInstallOptionError>
+  <messageBox_OperationTitle>Mensagem de aviso</messageBox_OperationTitle>
+  <messageBox_OperationCompleted>Operação atual concluída!</messageBox_OperationCompleted>
+  <messageBox_ExitAppTitle>Sair do programa</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>Antes de sair, certifique-se de que todas as operações foram concluídas. Tem certeza de que deseja sair da aplicação?</messageBox_ExitApp>
+</AppLanguage>
