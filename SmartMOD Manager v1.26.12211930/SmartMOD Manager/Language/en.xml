@@ -1,0 +1,92 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<AppLanguage>
+  <!--Main窗口-->
+  <Main>SmartMOD Manager v1.26.12211930</Main>
+  <!--工具栏1内容-->
+  <toolStripDropDownButton_GameList>Switch Game (&amp;T)</toolStripDropDownButton_GameList>
+  <toolStripMenuItem_EditGame>Edit Game List (&amp;E)</toolStripMenuItem_EditGame>
+  <toolStripButton_AddGame>Add Game (&amp;A)</toolStripButton_AddGame>
+  <toolStripButton_ImportMOD>Import MOD (&amp;O)</toolStripButton_ImportMOD>
+  <toolStripButton_ExportMOD>Export MOD (&amp;Z)</toolStripButton_ExportMOD>
+  <toolStripButton_InstallMOD>Install MOD (&amp;I)</toolStripButton_InstallMOD>
+  <toolStripButton_UninstallMOD>Uninstall MOD (&amp;U)</toolStripButton_UninstallMOD>
+  <toolStripButton_UnistallAll>Uninstall All MODs (&amp;C)</toolStripButton_UnistallAll>
+  <toolStripButton_MODInfo>View MOD Info (&amp;V)</toolStripButton_MODInfo>
+  <toolStripButton_DeleteMOD>Delete MOD (&amp;D)</toolStripButton_DeleteMOD>
+  <toolStripButton_RefreshListView>Refresh UI (&amp;R)</toolStripButton_RefreshListView>
+  <toolStripDropDownButton_Option>Settings (&amp;S)</toolStripDropDownButton_Option>
+  <toolStripButton_log>View Log (&amp;L)</toolStripButton_log>
+  <toolStripButton_About>About (&amp;H)</toolStripButton_About>
+  <!--设置菜单内容-->
+  <toolStripMenuItem_ShutdownInfo>Windows Shutdown/Logoff Prompt</toolStripMenuItem_ShutdownInfo>
+  <toolStripMenuItem_DelEmptyFolder>Auto-delete Empty Folders after Uninstall</toolStripMenuItem_DelEmptyFolder>
+  <toolStripMenuItem_InstallOption>Install/Uninstall Mode</toolStripMenuItem_InstallOption>
+  <toolStripMenuItem_Relation>Set to "Relation Mode"</toolStripMenuItem_Relation>
+  <toolStripMenuItem_Severe>Set to "Strict Mode"</toolStripMenuItem_Severe>
+  <toolStripMenuItem_LayoutMdi>Window Layout</toolStripMenuItem_LayoutMdi>
+  <toolStripMenuItem_LayoutH>Display as "Horizontal Tiled"</toolStripMenuItem_LayoutH>
+  <toolStripMenuItem_LayoutV>Display as "Vertical Tiled"</toolStripMenuItem_LayoutV>
+  <toolStripMenuItem_LayoutC>Display as "Stacked"</toolStripMenuItem_LayoutC>
+  <toolStripMenuItem_ViewMode>List View Mode</toolStripMenuItem_ViewMode>
+  <toolStripMenuItem_MODSIcon>Uninstalled MODs List as "Icons"</toolStripMenuItem_MODSIcon>
+  <toolStripMenuItem_MODSList>Uninstalled MODs List as "List"</toolStripMenuItem_MODSList>
+  <toolStripMenuItem_DONEIcon>Installed MODs List as "Icons"</toolStripMenuItem_DONEIcon>
+  <toolStripMenuItem_DONEList>Installed MODs List as "List"</toolStripMenuItem_DONEList>
+  <toolStripMenuItem_Background>Main Window Background Image</toolStripMenuItem_Background>
+  <toolStripMenuItem_Setbg>Select Local Image</toolStripMenuItem_Setbg>
+  <toolStripMenuItem_Alignbg>Toggle Image Alignment Mode</toolStripMenuItem_Alignbg>
+  <toolStripMenuItem_Clearbg>Clear Background Image</toolStripMenuItem_Clearbg>
+  <toolStripMenuItem_DeleteGameList>Clear Game List File "GAMEList.ini"</toolStripMenuItem_DeleteGameList>
+  <toolStripMenuItem_DeleteFileList>Rebuild MOD File Tree "MODFileList.ini"</toolStripMenuItem_DeleteFileList>
+  <toolStripMenuItem_DeleteLog>Clear Game Log File "Log.txt"</toolStripMenuItem_DeleteLog>
+  <!--工具栏2内容-->
+  <toolStripLabel_GameFolder>Game Directory:</toolStripLabel_GameFolder>
+  <toolStripButton_OpenGameFolder>Open Game Directory (&amp;G)</toolStripButton_OpenGameFolder>
+  <toolStripButton_OpenMODSFolder>Open MOD Directory (&amp;M)</toolStripButton_OpenMODSFolder>
+  <!--关于窗口-->
+  <About>About</About>
+  <!--说明-->
+  <label_Title>SmartMOD Manager\nOffline Game MOD File Manager</label_Title>
+  <richTextBox_Info>(1) Software Introduction:\n    This software is an open-source and free offline MOD file manager. It supports simultaneous management of multiple games, importing ZIP format MODs into the game MOD library, and exporting MOD files in ZIP format. It can install and uninstall game MODs, backing up game files replaced during installation, automatically restoring original files upon uninstallation, and automatically uninstalling associated affected MODs. Developed in C#, based on the .NET Framework 4.5.\n    The EXE runs without relying on any external files; required files are extracted at runtime, enabling lightweight and portable operation.\n    This software follows the [GPL‑3.0 (GNU General Public License v3.0)] open-source license, and the source code is available on [ GitHub ]. You may freely use, modify, and distribute this software within the scope of the license.\n\n(2) Feature Introduction:\n    [Add Game] Add different games for convenient management.\n    [Switch Game] Switch between different games for management.\n    [Edit Game List] Modify the configuration file of the added game list.\n    [Open Game Directory] Open the current game directory folder.\n    [Import MOD] Import ZIP format MOD resources into the game MOD library. Dragging and dropping ZIP format MOD packages into the software also imports them into the MOD library.\n    [Export MOD] Export MODs as ZIP format compressed packages.\n    [Open MOD Directory] Open the current uninstalled MOD library folder.\n    [Install MOD] Install MODs from the MOD library into the game, backing up game files that will be replaced during installation.\n    [Uninstall MOD] Uninstall MODs installed in the game, restoring the original game files during uninstallation, checking if the MOD is a prerequisite for other MODs, and uninstalling subsequently installed MODs together to prevent errors.\n    [Uninstall All MODs] Uninstall all MODs installed in the game in reverse chronological order, restoring the original game files during uninstallation.\n    [View MOD Info] View the image and text description of the selected MOD.\n    [Delete MOD] Delete the selected MOD from the game MOD library.\n    [Refresh UI] Refresh the list display.\n    [View Log] View the file modification status log in the game directory.\n    [Windows Shutdown/Logoff Prompt] Disable the prompt box suggesting to log off Windows when opening the software.\n    [Auto-delete Empty Folders after Uninstall] Set to automatically clean up empty folders in the game directory after uninstalling MODs.\n    [Install/Uninstall Mode] Provides two modes for installing and uninstalling MODs (In Relation Mode, if subsequently installed MODs overwrite some files of this MOD, these MODs must be uninstalled first; In Strict Mode, you must uninstall all MODs installed after this MOD to prevent errors caused by missing dependencies of subsequently installed MODs).\n    [Window Layout] Set the layout of sub-windows, providing horizontal, vertical, and stacked styles.\n    [List View Mode] Set the list display mode, providing list and icon styles.\n    [Main Window Background Image] Set the background image of the main window.\n    [Clear Game List File "GAMEList.ini"] Clear the file recording the game list.\n    [Rebuild MOD File Tree "MODFileList.ini"] Clear and regenerate the file tree file identifying all files within MODs.\n    [Clear Game Log File "Log.txt"] Clear the log file recording file modification statuses.\n    [语言 Language] Switch between different language versions.\n\n(3) Software Information:\n    First Compiled: November 21, 2026\n    Author: Yao Guangman (Matt.Yao)\n  </richTextBox_Info>
+  <button_Close>Close(&amp;C)</button_Close>
+  <!--MOD窗口-->
+  <listViewMODS>Game MOD Library (Uninstalled)</listViewMODS>
+  <listViewDONE>Game MOD Library (Installed)</listViewDONE>
+  <!--MOD信息窗口-->
+  <Information>Description Info</Information>
+  <richTextBox_TXTInfo>Description:\n    Running this software will generate a "SMM_DATABASE" folder in the game directory. Inside this folder, there is a "MODS" folder used to store imported but uninstalled MODs, and a "DONE" folder used to save installed MODs. The "DONE" folder is also used to back up replaced game files. Please do not arbitrarily change the contents of the "DONE" and "DONE" folders.\n    Each MOD must exist in an independent folder (Note: imported and exported ZIP packages must also have a main directory). After installation, files within this directory will be copied to the game's main directory.\n    In each MOD directory, an "SMM_MANUAL" folder can be placed to store "jpg" format images and "txt" format descriptions to explain the MOD.\n    Additionally, running the software will generate some files. For example, "xml" files in the "Language" folder are language packs, "AppLanguage.xml" is the currently used language pack, "APPSetting.xml" is the software settings file, "GAMEList.ini" is the game list file, "MODFileList.ini" records file list information within MODs, "RelationMODList.ini" records associated MOD information, and "Log.txt" is the installation log file.\n  </richTextBox_TXTInfo>
+  <!--MessageBox显示内容-->
+  <messageBox_ShutdownTitle>Log off current Windows Prompt</messageBox_ShutdownTitle>
+  <messageBox_Shutdown>1. When using this software to manage MODs, you need to ensure that the relevant game processes are closed, and no game or MOD resource files are open or occupied in the background, to avoid file errors.\n2. Logging off and logging back into the Windows system before operating might be a good idea.\n\nNote: Selecting "Yes" means you will log off the current Windows system.</messageBox_Shutdown>
+  <messageBox_AddGameTitle>Add New Game</messageBox_AddGameTitle>
+  <messageBox_NoAddGame>You have already added this game, no need to add it repeatedly!</messageBox_NoAddGame>
+  <messageBox_SetupMODTitle>Install MOD</messageBox_SetupMODTitle>
+  <messageBox_NoSelectMOD>No MODs selected for installation!</messageBox_NoSelectMOD>
+  <messageBox_SetupMODError>MOD file tree not found, installation failed!</messageBox_SetupMODError>
+  <messageBox_UninsMODTitle>Uninstall MOD</messageBox_UninsMODTitle>
+  <messageBox_NoSelectLastDONE>In Strict Mode, you must uninstall all MODs installed after this MOD to prevent errors caused by missing dependencies of subsequently installed MODs. Do you want to continue?\n\nNote: Selecting "Cancel" means doing nothing.</messageBox_NoSelectLastDONE>
+  <messageBox_HaveRelationDONE>In Relation Mode, because some subsequently installed MODs have overwritten parts of this MOD's files, these MODs need to be uninstalled first. Do you want to continue?\n\nNote: Selecting "Cancel" means doing nothing.</messageBox_HaveRelationDONE>
+  <messageBox_NoSelectDONE>No MODs selected for uninstallation</messageBox_NoSelectDONE>
+  <messageBox_UninsMODError>MOD file tree not found, uninstallation failed!</messageBox_UninsMODError>
+  <messageBox_ImportMODTitle>Import MOD</messageBox_ImportMODTitle>
+  <messageBox_ImportMODSucess>Successfully imported to the MODS library folder!</messageBox_ImportMODSucess>
+  <messageBox_ImportLikeMOD>A MOD file with the same name is already installed, please check the files!\n\nNote: The zip package name should match the base directory name inside the package, and cannot be the same as an installed MOD</messageBox_ImportLikeMOD>
+  <messageBox_ImportMODError>Failed to import MOD!</messageBox_ImportMODError>
+  <messageBox_ExportMODTitle>Export MOD</messageBox_ExportMODTitle>
+  <messageBox_ExportMODSucess>Successfully exported MOD file to the specified location!</messageBox_ExportMODSucess>
+  <messageBox_NoSeleceExportMOD>No MODs selected for export!</messageBox_NoSeleceExportMOD>
+  <messageBox_ExportMODError>Failed to export MOD!</messageBox_ExportMODError>
+  <messageBox_DeleteMODTitle>Delete MOD</messageBox_DeleteMODTitle>
+  <messageBox_DeleteMODSucess>Successfully deleted the selected MOD files from the MOD library!</messageBox_DeleteMODSucess>
+  <messageBox_NoSeleceDeleteMOD>No MODs selected for deletion!</messageBox_NoSeleceDeleteMOD>
+  <messageBox_DeleteMODError>Failed to delete MOD!</messageBox_DeleteMODError>
+  <messageBox_InstallOptionTitle>Install/Uninstall Mode Switch</messageBox_InstallOptionTitle>
+  <messageBox_RelationInstallOptionSucess>Successfully changed to Relation Mode. In Relation Mode, only associated MODs affected by the current MOD need to be uninstalled.</messageBox_RelationInstallOptionSucess>
+  <messageBox_RelationInstallOptionError>Failed to change to Relation Mode. Mode switching requires uninstalling all MODs installed in the game first. Please uninstall and try again!</messageBox_RelationInstallOptionError>
+  <messageBox_SevereInstallOptionSucess>Successfully changed to Strict Mode. In Strict Mode, all MODs installed after this MOD must be uninstalled.</messageBox_SevereInstallOptionSucess>
+  <messageBox_SevereInstallOptionError>Failed to change to Strict Mode. Mode switching requires uninstalling all MODs installed in the game first. Please uninstall and try again!</messageBox_SevereInstallOptionError>
+  <messageBox_OperationTitle>Prompt Info</messageBox_OperationTitle>
+  <messageBox_OperationCompleted>Current operation completed!</messageBox_OperationCompleted>
+  <messageBox_ExitAppTitle>Exit Program</messageBox_ExitAppTitle>
+  <messageBox_ExitApp>Before exiting, please ensure all operations are completed. Are you sure you want to exit the application?</messageBox_ExitApp>
+</AppLanguage>
