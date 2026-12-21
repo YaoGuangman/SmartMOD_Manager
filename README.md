@@ -97,15 +97,13 @@ Backup and restore functionality: backs up original game files during installati
 
 ## 游戏界面：
 ## Game Interface:
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174143982-635197927.png)
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174150542-1898173289.png)
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174156259-1630281702.png)
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174203616-1245226610.png)
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174211037-835849624.png)
-![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261219174218963-1661417115.png)
+![2](https://img2024.cnblogs.com/blog/133956/202612/133956-20261221212146905-1842931980.png)
 
 ## Github：
 [https://github.com/YaoGuangman/SmartMOD_Manager](https://)
+
+## 博客园：
+[[https://github.com/YaoGuangman/SmartMOD_Manager](https://www.cnblogs.com/mane/p/23775650)](https://)
 
 ## 百度网盘（Release）
 [https://pan.baidu.com/s/1uYJPK9Y-FQI0bRa28Xp9bg?pwd=2026 ](https://‸)
